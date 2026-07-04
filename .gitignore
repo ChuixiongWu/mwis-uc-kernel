@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+
+# Not part of this code release: paper source (packaged/distributed
+# separately) and any results/ output directories (not disclosed publicly).
+/paper/
+/paper.zip
+scripts/results/
+scripts/geometric_kernel/results/
+scripts/quantum_kernel/results/
+
+# q100_green_h2_commitment_v1 code (src/, config/) is tracked; its data
+# files (price/scenario/parameter datasets, some third-party-sourced) are
+# not disclosed publicly.
+q100_green_h2_commitment_v1/data/
+q100_green_h2_commitment_v1/april_quantum_handoff/

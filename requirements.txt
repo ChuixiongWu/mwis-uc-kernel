@@ -1,0 +1,9 @@
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+dimod>=0.12
+dwave-neal>=0.6
+dwave-samplers>=1.7
+amazon-braket-sdk>=1.90
+matplotlib>=3.8
+pytest>=8.0

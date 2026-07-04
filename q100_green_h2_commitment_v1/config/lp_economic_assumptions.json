@@ -1,0 +1,45 @@
+{
+  "_meta": {
+    "description": "LP-stage economic realism assumptions for q192 base_realistic_supported. These do not add QUBO binary variables.",
+    "version": "1.0",
+    "scenario": "base_realistic_supported"
+  },
+  "grid": {
+    "import_limit_mw": 15.0,
+    "export_limit_mw": 30.0,
+    "import_adder_gbp_per_mwh": 15.0,
+    "export_fee_gbp_per_mwh": 3.0,
+    "imbalance_cost_gbp_per_mwh": 5.0
+  },
+  "bess": {
+    "degradation_gbp_per_mwh_throughput": 50.0
+  },
+  "electrolyzer": {
+    "variable_degradation_gbp_per_kg_h2": 0.10
+  },
+  "fuel_cell": {
+    "h2_opportunity_value_gbp_per_kg": 5.0,
+    "variable_om_gbp_per_mwh": 25.0,
+    "degradation_gbp_per_mwh": 25.0,
+    "dispatch_threshold_gbp_per_mwh": null
+  },
+  "hydrogen": {
+    "effective_h2_revenue_gbp_per_kg": 5.0,
+    "water_cost_gbp_per_kg_h2": 0.02,
+    "compression_storage_cost_gbp_per_kg_h2": 0.10,
+    "offtake_model": "monthly_contract_with_daily_flex",
+    "daily_min_delivery_kg": 3000.0,
+    "daily_max_delivery_kg": 6000.0,
+    "monthly_contract_kg": 135000.0,
+    "allow_spot_h2_sales": false,
+    "spot_price_gbp_per_kg": 0.0,
+    "shortfall_penalty_gbp_per_kg": 5.0
+  },
+  "project_post_processing": {
+    "total_capex_gbp": 140000000.0,
+    "fixed_om_fraction_per_year": 0.025,
+    "wacc": 0.08,
+    "asset_life_years": 20,
+    "capital_recovery_factor": 0.102
+  }
+}

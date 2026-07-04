@@ -1,0 +1,46 @@
+{
+  "_meta": {
+    "description": "Capacities for 100–200 qubit commitment-only cases (100-parametre sub-project).",
+    "version": "1.0"
+  },
+  "wind": {
+    "capacity_mw": 30,
+    "capacity_factor_target": 0.257,
+    "_capacity_factor_note": "Base realistic England onshore wind target. Raw scenarios are scaled at load time; QUBO variable count is unchanged."
+  },
+  "electrolyzer": {
+    "module_rated_power_mw": 5.0,
+    "n_modules_q144": 4,
+    "n_modules_q168": 4,
+    "n_modules_q192": 6,
+    "power_levels_mw": [0.0, 2.0, 3.5, 5.0]
+  },
+  "fuel_cell": {
+    "module_rated_power_mw": 2.0,
+    "n_modules_q144": 2,
+    "n_modules_q168": 3,
+    "n_modules_q192": 2,
+    "power_levels_mw": [0.0, 0.8, 1.4, 2.0]
+  },
+  "battery": {
+    "capacity_mwh": 20.0,
+    "max_power_mw": 10.0,
+    "power_levels_mw": [0.0, 3.0, 6.0, 10.0]
+  },
+  "hydrogen_storage": {
+    "tank_capacity_kg": 5000,
+    "tank_min_kg": 500,
+    "sell_price_gbp_per_kg": 5.0,
+    "daily_contract_kg_q144": 1200,
+    "daily_contract_kg_q168": 1200,
+    "daily_contract_kg_q192": 4500,
+    "_contract_note": "q192 base_realistic_supported uses 4500 kg/day for a 30 MW electrolyser. q144/q168 remain dev-only.",
+    "sell_levels_kg_per_h": [0, 100, 250, 500]
+  },
+  "initial_state": {
+    "bess_soc_initial_mwh": 10.0,
+    "bess_soc_terminal_mwh": 10.0,
+    "h2_tank_initial_kg": 2500,
+    "h2_tank_terminal_kg": 2500
+  }
+}

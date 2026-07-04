@@ -1,0 +1,14 @@
+{
+  "cap_usd": 300.00,
+  "cumulative_spend_usd": 78.80,
+  "remaining_usd": 221.20,
+  "source_of_truth": "reconciled from aws_spend_log.json (21 tasks; cumulative $78.80) supersedes REPRODUCIBILITY.md §6 stale $76.20. validation_campaign_budget.json ($39.40 cumulative) is a narrower subset (validation campaign only) — not contradictory.",
+  "tiers": {
+    "smoke": 10.00,
+    "scaling": 50.00,
+    "rolling": 40.00,
+    "reserve": 20.00
+  },
+  "pipeline": "move-wmis-geometric",
+  "reconciled_at": "2026-06-29T16:30:00+08:00"
+}
