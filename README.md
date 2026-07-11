@@ -43,8 +43,6 @@ scripts/
   quantum_kernel/                the move-WMIS kernel: move generation, LP-dual scoring,
                                  diversity pruning, SA refinement, AHS solving + post-processing,
                                  2-row folding embedding, N-scaling sweep driver
-  quantum/                      legacy AHS zig-zag encoding helper (used by an earlier
-                                 exploratory AHS sampler; retained for provenance)
   unified_field/                shared move/excitation-field bridge layer used by the kernel
   results/                      not included in this code release; driver scripts write
                                  their output here when run
