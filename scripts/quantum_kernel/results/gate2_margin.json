@@ -1,0 +1,9 @@
+{
+  "status": "not_run",
+  "reason": "gate1_failed",
+  "gate1_verdict": "FAIL",
+  "gate1_artifact": "our_work/quantum_kernel/results/gate1_sign_eval.json",
+  "prereg_cite": "PREREGISTRATION.md \u00a73: Gate-2 runs only if Gate-1 PRIMARY passes",
+  "single_instance_disclaimer": "Gate-2 is run on one day and one 100-scenario realisation. A pass is an existence proof that LP shadow prices can drive a margin-improving refinement on this instance. It is NOT a generalisation claim across days, price paths, or scenario draws.",
+  "reference_margin_gbp": 10197.896675
+}

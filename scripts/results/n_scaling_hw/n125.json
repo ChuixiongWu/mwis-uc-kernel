@@ -1,0 +1,104 @@
+{
+  "n_atoms_requested": 125,
+  "n_atoms_actual": 125,
+  "date": "2026-04-09",
+  "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/2ef72cfc-f336-4b9a-8a49-377c3b52d170",
+  "n_shots": 200,
+  "status": "optimal",
+  "aws_failure_reason": null,
+  "n_valid_shots": 25,
+  "n_atom_loss": 175,
+  "valid_rate": 0.125,
+  "objective": 12124.25,
+  "n_selected": 26,
+  "ahs_layout": {
+    "broken_edges": [
+      [
+        "off_m0_h11",
+        "off_m0_h10"
+      ],
+      [
+        "off_m0_h11",
+        "off_m1_h10"
+      ],
+      [
+        "off_m1_h11",
+        "off_m0_h10"
+      ],
+      [
+        "off_m1_h11",
+        "off_m1_h10"
+      ],
+      [
+        "off_m1_h11",
+        "off_m2_h10"
+      ],
+      [
+        "off_m2_h11",
+        "off_m1_h10"
+      ],
+      [
+        "off_m2_h11",
+        "off_m2_h10"
+      ],
+      [
+        "off_m2_h11",
+        "off_m3_h10"
+      ],
+      [
+        "off_m3_h11",
+        "off_m2_h10"
+      ],
+      [
+        "off_m3_h11",
+        "off_m3_h10"
+      ],
+      [
+        "off_m3_h11",
+        "off_m4_h10"
+      ],
+      [
+        "off_m4_h11",
+        "off_m3_h10"
+      ],
+      [
+        "off_m4_h11",
+        "off_m4_h10"
+      ],
+      [
+        "off_m4_h11",
+        "off_m5_h10"
+      ],
+      [
+        "off_m5_h11",
+        "off_m4_h10"
+      ],
+      [
+        "off_m5_h11",
+        "off_m5_h10"
+      ]
+    ],
+    "broken_edge_count": 16,
+    "n_atoms": 125,
+    "fov_ok": true,
+    "x_max": 55.0
+  },
+  "local_layout_diagnostic": {
+    "x_max": 55.0,
+    "y_max": 64.0,
+    "min_spacing": 5.0,
+    "broken_edge_count": 16,
+    "fov_ok": true,
+    "atom_count_ok": true,
+    "all_ok": true
+  },
+  "ahs_params": {
+    "omega_max": 8000000.0,
+    "det_start": -30000000.0,
+    "det_end": 30000000.0,
+    "delta_local_peak": -125000000.0,
+    "T": 4e-06,
+    "plateau": true
+  },
+  "recorded_at": "2026-07-03T15:02:21Z"
+}

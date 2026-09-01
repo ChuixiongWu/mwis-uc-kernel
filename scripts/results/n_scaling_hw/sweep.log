@@ -1,0 +1,64 @@
+
+[1/4] N=75
+
+============================================================
+  N = 75
+============================================================
+  Graph: 75 nodes, 230 edges
+/home/quantum/.local/lib/python3.10/site-packages/braket/experimental_capabilities/experimental_capability_context.py:126: UserWarning: You are enabling experimental capabilities. To view descriptions and restrictions of experimental capabilities, please review Amazon Braket Developer Guide (https://docs.aws.amazon.com/braket/latest/developerguide/braket-experimental-capabilities.html).
+  warnings.warn(
+  Geometry: x_max=40.0, y_max=64.0, min_spacing=5.0, broken_edges=0, fov_ok=True, atom_count_ok=True
+  Status: optimal
+  ARN: arn:aws:braket:us-east-1:000000000000:quantum-task/6e3af79e-1eb7-424e-bbed-4899849752b3
+  n_selected=17, objective=8784.85
+  valid_shots=91, atom_loss=109
+  Saved: /home/quantum/wcx_data/4cjy/GreenHydrogen/our_work/results/n_scaling_hw/n75.json
+
+[2/4] N=100
+
+============================================================
+  N = 100
+============================================================
+  Graph: 100 nodes, 318 edges
+  Geometry: x_max=50.0, y_max=64.0, min_spacing=5.0, broken_edges=16, fov_ok=True, atom_count_ok=True
+  Status: optimal
+  ARN: arn:aws:braket:us-east-1:000000000000:quantum-task/b08d5ea1-223c-4e13-9b32-5228686b38e3
+  n_selected=19, objective=9504.95
+  valid_shots=19, atom_loss=181
+  Saved: /home/quantum/wcx_data/4cjy/GreenHydrogen/our_work/results/n_scaling_hw/n100.json
+
+[3/4] N=125
+
+============================================================
+  N = 125
+============================================================
+  Graph: 125 nodes, 406 edges
+  Geometry: x_max=55.0, y_max=64.0, min_spacing=5.0, broken_edges=16, fov_ok=True, atom_count_ok=True
+  Status: optimal
+  ARN: arn:aws:braket:us-east-1:000000000000:quantum-task/2ef72cfc-f336-4b9a-8a49-377c3b52d170
+  n_selected=26, objective=12124.25
+  valid_shots=25, atom_loss=175
+  Saved: /home/quantum/wcx_data/4cjy/GreenHydrogen/our_work/results/n_scaling_hw/n125.json
+
+[4/4] N=144
+
+============================================================
+  N = 144
+============================================================
+  Graph: 144 nodes, 488 edges
+  Geometry: x_max=55.0, y_max=64.0, min_spacing=5.0, broken_edges=16, fov_ok=True, atom_count_ok=True
+  Status: optimal
+  ARN: arn:aws:braket:us-east-1:000000000000:quantum-task/a220faff-e00f-4772-84ab-dca381272f84
+  n_selected=26, objective=12020.45
+  valid_shots=49, atom_loss=151
+  Saved: /home/quantum/wcx_data/4cjy/GreenHydrogen/our_work/results/n_scaling_hw/n144.json
+
+============================================================
+  SWEEP SUMMARY
+============================================================
+  N=75: status=optimal, arn=arn:aws:braket:us-east-1:000000000000:quantum-task/6e3af79e-1eb7-424e-bbed-4899849752b3
+  N=100: status=optimal, arn=arn:aws:braket:us-east-1:000000000000:quantum-task/b08d5ea1-223c-4e13-9b32-5228686b38e3
+  N=125: status=optimal, arn=arn:aws:braket:us-east-1:000000000000:quantum-task/2ef72cfc-f336-4b9a-8a49-377c3b52d170
+  N=144: status=optimal, arn=arn:aws:braket:us-east-1:000000000000:quantum-task/a220faff-e00f-4772-84ab-dca381272f84
+
+  Total time: 1741s

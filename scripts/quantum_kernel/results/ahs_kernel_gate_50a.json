@@ -1,0 +1,282 @@
+{
+  "task_arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/95865d9e-7c23-4d1e-89b7-53dbe6030279",
+  "task_status": "COMPLETED",
+  "n_atoms": 50,
+  "n_shots": 200,
+  "day": "2026-04-09",
+  "estimated_cost_usd": 2.3,
+  "timestamp": "2026-06-30T05:04:33.758320+00:00",
+  "exact_mwis_objective": 6972.9,
+  "exact_mwis_n_selected": 13,
+  "exact_mwis_selected": [
+    {
+      "node": "off_m0_h11",
+      "module": 0,
+      "hour": 11,
+      "weight": 476.25
+    },
+    {
+      "node": "off_m0_h18",
+      "module": 0,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m0_h4",
+      "module": 0,
+      "hour": 4,
+      "weight": 481.15000000000003
+    },
+    {
+      "node": "off_m0_h6",
+      "module": 0,
+      "hour": 6,
+      "weight": 576.55
+    },
+    {
+      "node": "off_m0_h8",
+      "module": 0,
+      "hour": 8,
+      "weight": 599.5
+    },
+    {
+      "node": "off_m2_h18",
+      "module": 2,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m2_h4",
+      "module": 2,
+      "hour": 4,
+      "weight": 481.15000000000003
+    },
+    {
+      "node": "off_m3_h6",
+      "module": 3,
+      "hour": 6,
+      "weight": 576.55
+    },
+    {
+      "node": "off_m3_h8",
+      "module": 3,
+      "hour": 8,
+      "weight": 599.5
+    },
+    {
+      "node": "off_m5_h18",
+      "module": 5,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m5_h4",
+      "module": 5,
+      "hour": 4,
+      "weight": 481.15000000000003
+    },
+    {
+      "node": "off_m5_h6",
+      "module": 5,
+      "hour": 6,
+      "weight": 576.55
+    },
+    {
+      "node": "off_m5_h8",
+      "module": 5,
+      "hour": 8,
+      "weight": 599.5
+    }
+  ],
+  "raw_best_objective": 6562.7,
+  "raw_best_ratio": 0.941172,
+  "raw_n_selected": 14,
+  "post_best_objective": 5898.450000000001,
+  "post_best_ratio": 0.845911,
+  "post_n_selected": 11,
+  "post_selected": [
+    {
+      "node": "off_m0_h18",
+      "module": 0,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m0_h4",
+      "module": 0,
+      "hour": 4,
+      "weight": 481.15000000000003
+    },
+    {
+      "node": "off_m0_h6",
+      "module": 0,
+      "hour": 6,
+      "weight": 576.55
+    },
+    {
+      "node": "off_m1_h8",
+      "module": 1,
+      "hour": 8,
+      "weight": 599.5
+    },
+    {
+      "node": "off_m3_h18",
+      "module": 3,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m3_h4",
+      "module": 3,
+      "hour": 4,
+      "weight": 481.15000000000003
+    },
+    {
+      "node": "off_m3_h6",
+      "module": 3,
+      "hour": 6,
+      "weight": 576.55
+    },
+    {
+      "node": "off_m3_h9",
+      "module": 3,
+      "hour": 9,
+      "weight": 531.95
+    },
+    {
+      "node": "off_m5_h18",
+      "module": 5,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m5_h5",
+      "module": 5,
+      "hour": 5,
+      "weight": 527.05
+    },
+    {
+      "node": "off_m5_h8",
+      "module": 5,
+      "hour": 8,
+      "weight": 599.5
+    }
+  ],
+  "n_valid_shots": 150,
+  "n_atom_loss": 50,
+  "valid_rate": 0.75,
+  "sa_best_energy": 6374.700000000001,
+  "sa_n_selected": 12,
+  "sa_ratio": 0.914211,
+  "sa_selected": [
+    {
+      "node": "off_m0_h11",
+      "module": 0,
+      "hour": 11,
+      "weight": 476.25
+    },
+    {
+      "node": "off_m0_h18",
+      "module": 0,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m0_h4",
+      "module": 0,
+      "hour": 4,
+      "weight": 481.15000000000003
+    },
+    {
+      "node": "off_m0_h6",
+      "module": 0,
+      "hour": 6,
+      "weight": 576.55
+    },
+    {
+      "node": "off_m1_h8",
+      "module": 1,
+      "hour": 8,
+      "weight": 599.5
+    },
+    {
+      "node": "off_m3_h18",
+      "module": 3,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m3_h4",
+      "module": 3,
+      "hour": 4,
+      "weight": 481.15000000000003
+    },
+    {
+      "node": "off_m3_h6",
+      "module": 3,
+      "hour": 6,
+      "weight": 576.55
+    },
+    {
+      "node": "off_m3_h9",
+      "module": 3,
+      "hour": 9,
+      "weight": 531.95
+    },
+    {
+      "node": "off_m5_h18",
+      "module": 5,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m5_h5",
+      "module": 5,
+      "hour": 5,
+      "weight": 527.05
+    },
+    {
+      "node": "off_m5_h8",
+      "module": 5,
+      "hour": 8,
+      "weight": 599.5
+    }
+  ],
+  "sa_params": {
+    "iters": 10000,
+    "initial_temp": 100.0,
+    "cooling_rate": 0.999,
+    "min_temp": 0.001,
+    "seed": 42
+  },
+  "lp_status": "optimal",
+  "lp_margin": 7497.18,
+  "margin_ratio": 1.0423,
+  "exact_lp_margin": 7192.92,
+  "ref_lp_margin": 10197.9,
+  "ahs_lp_margin": 7797.18,
+  "schedule_params": {
+    "omega_max": 8000000.0,
+    "det_start": -30000000.0,
+    "det_end": 30000000.0,
+    "delta_local_peak": -125000000.0,
+    "T": 4e-06,
+    "plateau": true
+  },
+  "n_broken_edges": 16,
+  "layout_fov_ok": true,
+  "gate_mwis": "PASSED",
+  "gate_lp": "PASSED",
+  "gate_overall": "PASSED",
+  "gate_threshold_mwis": 0.6,
+  "budget_preflight_remaining": 221.2,
+  "total_runtime_s": 1209.2,
+  "pipeline_version": "ahs-inner-kernel-wave2-gate",
+  "graph": {
+    "n_nodes": 50,
+    "n_edges": 137,
+    "weight_min": -515.25,
+    "weight_max": 599.5,
+    "weight_mean": 413.7660000000001
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "day": "2026-04-09",
+  "reference": "chrono_114",
+  "policy": "chronological_fill",
+  "reference_on_hours": 114,
+  "top_k": 50,
+  "timestamp": "2026-06-25T00:00:49+00:00",
+  "mwis_result": {
+    "n_nodes": 50,
+    "n_edges": 185,
+    "tsp_edges": 0,
+    "n_selected": 6,
+    "objective": 50351.62576576577,
+    "selected_move_ids": [
+      "dc_ls1_m0_off0_1_2_3_on",
+      "dc_ls1_m1_off0_1_2_3_on",
+      "dc_ls1_m2_off0_1_2_3_on",
+      "dc_ls1_m3_off0_1_2_3_on",
+      "dc_ls1_m4_off0_1_2_3_on",
+      "dc_ls1_m5_off0_1_2_3_on"
+    ],
+    "mwis_status": "optimal",
+    "greedy_baseline_objective": 50351.62576576577,
+    "greedy_baseline_n_selected": 6,
+    "greedy_baseline_ids": [
+      "dc_ls1_m0_off0_1_2_3_on",
+      "dc_ls1_m1_off0_1_2_3_on",
+      "dc_ls1_m2_off0_1_2_3_on",
+      "dc_ls1_m3_off0_1_2_3_on",
+      "dc_ls1_m4_off0_1_2_3_on",
+      "dc_ls1_m5_off0_1_2_3_on"
+    ],
+    "mwis_beats_greedy": false
+  }
+}

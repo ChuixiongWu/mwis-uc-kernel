@@ -1,0 +1,5 @@
+parameter,value,unit
+battery_soc_initial_mwh,8.000000000000002,MWh
+battery_soc_terminal_mwh,8.000000000000002,MWh
+h2_tank_initial_kg,3200.0000000000014,kg
+h2_tank_terminal_kg,3200.0000000000014,kg

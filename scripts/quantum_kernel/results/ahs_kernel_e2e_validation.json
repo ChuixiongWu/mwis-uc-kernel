@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-06-30T05:30:46+00:00",
+  "instance": {
+    "day": "2026-04-09",
+    "n_nodes": 50,
+    "n_edges": 137,
+    "reference": "chronological_fill",
+    "target_on_hours": 114
+  },
+  "pipeline_stages": {
+    "ahs_mwis": {
+      "objective": 5898.450000000001,
+      "n_selected": 11,
+      "source": "T8 hardware",
+      "ratio_vs_exact": 0.8459105967388032
+    },
+    "sa_warmstart": {
+      "objective": 6374.700000000001,
+      "n_selected": 12,
+      "improvement_pct": 8.07,
+      "sa_params": {
+        "iters": 10000,
+        "initial_temp": 100.0,
+        "cooling_rate": 0.999,
+        "seed": 42
+      }
+    },
+    "dispatch": {
+      "feasible": true,
+      "runtime_s": 1209.2
+    },
+    "lp_repair": {
+      "lp_status": "optimal",
+      "lp_margin": 7497.18,
+      "lp_runtime_s": 1209.2
+    }
+  },
+  "comparison": {
+    "ahs_pipeline": {
+      "lp_status": "optimal",
+      "lp_margin": 7497.18,
+      "source": "T8 cached"
+    },
+    "exact_mwis_sa_pipeline": {
+      "lp_status": "optimal",
+      "lp_margin": 7192.92047847359,
+      "exact_mwis_objective": 6972.9,
+      "exact_mwis_n_selected": 13,
+      "sa_energy": 6972.9,
+      "sa_n_selected": 13,
+      "dispatch_runtime_s": 316.62130386196077
+    },
+    "exact_mwis_only_pipeline": {
+      "lp_status": "optimal",
+      "lp_margin": 7192.92,
+      "source": "T8 cached"
+    },
+    "sa_cold_pipeline": {
+      "lp_status": "optimal",
+      "lp_margin": 7197.178635972534,
+      "sa_energy": 6823.05,
+      "sa_n_selected": 13,
+      "dispatch_runtime_s": 315.87952673248947
+    },
+    "reference": {
+      "lp_status": "optimal",
+      "lp_margin": 10197.9,
+      "source": "T8 cached"
+    }
+  },
+  "margin_ratio_vs_exact_sa": 1.0423,
+  "margin_ratio_vs_exact_only": 1.0423,
+  "gate_margin_ratio_threshold": 0.7,
+  "gate_margin_vs_exact_sa": "PASSED",
+  "gate_margin_vs_exact_only": "PASSED",
+  "gate_e2e": "PASSED",
+  "total_runtime_s": 632.5,
+  "pipeline_version": "ahs-inner-kernel-wave2-e2e",
+  "t8_source_arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/95865d9e-7c23-4d1e-89b7-53dbe6030279"
+}

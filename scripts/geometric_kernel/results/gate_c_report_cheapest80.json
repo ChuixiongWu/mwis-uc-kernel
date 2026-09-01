@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-06-29T13:43:47.464748+00:00",
+  "pipeline": "move-wmis-geometric",
+  "day": "2026-04-09",
+  "reference": "cheapest_80",
+  "parameters": {
+    "top_k": 50,
+    "margin_threshold": 0.7,
+    "min_edge_fraction": 0.95,
+    "min_cardinality": 25,
+    "min_feasible_days": 1
+  },
+  "criteria": {
+    "A_geometry": {
+      "unit_disk_edge_fraction": 1.0,
+      "fov_ok": false,
+      "threshold_edge_fraction": 0.95,
+      "pass": false
+    },
+    "B_cardinality": {
+      "n_geometric_moves": 50,
+      "threshold": 25,
+      "pass": true
+    },
+    "C_margin": {
+      "geometric_margin_gbp": 0.0,
+      "combinatorial_hybrid_margin_gbp": 11995.611696666632,
+      "ratio": 0.0,
+      "threshold": 0.7,
+      "pass": false
+    },
+    "D_value": {
+      "geometric_margin_gbp": 0.0,
+      "sa_cold_start_margin_gbp": 0.0,
+      "pass": true
+    },
+    "feasibility_floor": {
+      "n_feasible_days": 0,
+      "min_required": 1,
+      "pass": false
+    }
+  },
+  "global_pass": false,
+  "exit_code": 1
+}

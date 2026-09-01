@@ -1,0 +1,2160 @@
+{
+  "status": "ok",
+  "timestamp": "2026-06-23T18:27:10+00:00",
+  "reference": {
+    "n_el_on": 114,
+    "on_by_hour": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      0,
+      0,
+      4,
+      0,
+      4,
+      0,
+      4,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "off_slots": 30
+  },
+  "generation": {
+    "total": 379,
+    "by_type": {
+      "cross_module_swap": 24,
+      "dc_ls1": 70,
+      "dc_ls2": 114,
+      "k_exchange": 0,
+      "delete_insert": 144,
+      "clustered_integer": 27
+    },
+    "errors": null
+  },
+  "pruning": {
+    "total_input": 379,
+    "total_selected": 30,
+    "k_target": 30,
+    "diversity_satisfied": true,
+    "modules_covered": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "segments_covered": [
+      "late",
+      "mid"
+    ],
+    "move_types_covered": [
+      "delete",
+      "insert",
+      "unknown"
+    ]
+  },
+  "mwis": {
+    "n_nodes": 30,
+    "n_edges": 79,
+    "tsp_edges": 0,
+    "n_selected": 6,
+    "objective": 44303.62576576577,
+    "selected_move_ids": [
+      "dc_ls1_m0_off0_1_2_3_on",
+      "dc_ls1_m1_off0_1_2_3_on",
+      "dc_ls1_m2_off0_1_2_3_on",
+      "dc_ls1_m3_off0_1_2_3_on",
+      "dc_ls1_m4_off0_1_2_3_on",
+      "dc_ls1_m5_off0_1_2_3_on"
+    ],
+    "mwis_status": "optimal",
+    "greedy_baseline_objective": 44303.62576576577,
+    "greedy_baseline_n_selected": 6,
+    "greedy_baseline_ids": [
+      "dc_ls1_m0_off0_1_2_3_on",
+      "dc_ls1_m1_off0_1_2_3_on",
+      "dc_ls1_m2_off0_1_2_3_on",
+      "dc_ls1_m3_off0_1_2_3_on",
+      "dc_ls1_m4_off0_1_2_3_on",
+      "dc_ls1_m5_off0_1_2_3_on"
+    ],
+    "mwis_beats_greedy": false
+  },
+  "sa_warm": {
+    "best_energy": -44303.62576576577,
+    "best_weight_sum": 44303.62576576577,
+    "iterations": 3000,
+    "warm_start_used": true,
+    "iterations_to_95pct": 0,
+    "iterations_to_99pct": 0,
+    "runtime_s": 0.0195
+  },
+  "sa_cold": {
+    "best_energy": -7383.937627627627,
+    "best_weight_sum": 7383.937627627627,
+    "iterations": 3000,
+    "warm_start_used": false,
+    "iterations_to_95pct": 0,
+    "iterations_to_99pct": 0,
+    "runtime_s": 0.0076
+  },
+  "sa_comparison": {
+    "speedup_95pct": null,
+    "warm_better": true,
+    "warm_faster": false,
+    "warm_95pct": 0,
+    "cold_95pct": 0,
+    "warm_99pct": 0,
+    "cold_99pct": 0,
+    "warm_final_energy": -44303.62576576577,
+    "cold_final_energy": -7383.937627627627
+  },
+  "sa_parameters": {
+    "initial_temp": 1000.0,
+    "cooling_rate": 0.995,
+    "min_temp": 0.01,
+    "steps_per_temp": 100,
+    "max_iterations": 3000,
+    "random_seed": 42
+  },
+  "unified_field": {
+    "metric_channels": [
+      "delivery_kg",
+      "grid_mw",
+      "tank_kg"
+    ],
+    "tsp_enabled": false,
+    "tsp_late_hours": []
+  },
+  "convergence_histories": {
+    "warm": [
+      {
+        "iteration": 0,
+        "best_energy": -44303.62576576577,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 15,
+        "best_energy": -44303.62576576577,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 30,
+        "best_energy": -44303.62576576577,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 45,
+        "best_energy": -44303.62576576577,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 60,
+        "best_energy": -44303.62576576577,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 75,
+        "best_energy": -44303.62576576577,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 90,
+        "best_energy": -44303.62576576577,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 105,
+        "best_energy": -44303.62576576577,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 120,
+        "best_energy": -44303.62576576577,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 135,
+        "best_energy": -44303.62576576577,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 150,
+        "best_energy": -44303.62576576577,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 165,
+        "best_energy": -44303.62576576577,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 180,
+        "best_energy": -44303.62576576577,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 195,
+        "best_energy": -44303.62576576577,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 210,
+        "best_energy": -44303.62576576577,
+        "temperature": 990.025
+      },
+      {
+        "iteration": 225,
+        "best_energy": -44303.62576576577,
+        "temperature": 990.025
+      },
+      {
+        "iteration": 240,
+        "best_energy": -44303.62576576577,
+        "temperature": 990.025
+      },
+      {
+        "iteration": 255,
+        "best_energy": -44303.62576576577,
+        "temperature": 990.025
+      },
+      {
+        "iteration": 270,
+        "best_energy": -44303.62576576577,
+        "temperature": 990.025
+      },
+      {
+        "iteration": 285,
+        "best_energy": -44303.62576576577,
+        "temperature": 990.025
+      },
+      {
+        "iteration": 300,
+        "best_energy": -44303.62576576577,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 315,
+        "best_energy": -44303.62576576577,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 330,
+        "best_energy": -44303.62576576577,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 345,
+        "best_energy": -44303.62576576577,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 360,
+        "best_energy": -44303.62576576577,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 375,
+        "best_energy": -44303.62576576577,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 390,
+        "best_energy": -44303.62576576577,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 405,
+        "best_energy": -44303.62576576577,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 420,
+        "best_energy": -44303.62576576577,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 435,
+        "best_energy": -44303.62576576577,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 450,
+        "best_energy": -44303.62576576577,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 465,
+        "best_energy": -44303.62576576577,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 480,
+        "best_energy": -44303.62576576577,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 495,
+        "best_energy": -44303.62576576577,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 510,
+        "best_energy": -44303.62576576577,
+        "temperature": 975.248753
+      },
+      {
+        "iteration": 525,
+        "best_energy": -44303.62576576577,
+        "temperature": 975.248753
+      },
+      {
+        "iteration": 540,
+        "best_energy": -44303.62576576577,
+        "temperature": 975.248753
+      },
+      {
+        "iteration": 555,
+        "best_energy": -44303.62576576577,
+        "temperature": 975.248753
+      },
+      {
+        "iteration": 570,
+        "best_energy": -44303.62576576577,
+        "temperature": 975.248753
+      },
+      {
+        "iteration": 585,
+        "best_energy": -44303.62576576577,
+        "temperature": 975.248753
+      },
+      {
+        "iteration": 600,
+        "best_energy": -44303.62576576577,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 615,
+        "best_energy": -44303.62576576577,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 630,
+        "best_energy": -44303.62576576577,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 645,
+        "best_energy": -44303.62576576577,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 660,
+        "best_energy": -44303.62576576577,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 675,
+        "best_energy": -44303.62576576577,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 690,
+        "best_energy": -44303.62576576577,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 705,
+        "best_energy": -44303.62576576577,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 720,
+        "best_energy": -44303.62576576577,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 735,
+        "best_energy": -44303.62576576577,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 750,
+        "best_energy": -44303.62576576577,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 765,
+        "best_energy": -44303.62576576577,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 780,
+        "best_energy": -44303.62576576577,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 795,
+        "best_energy": -44303.62576576577,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 810,
+        "best_energy": -44303.62576576577,
+        "temperature": 960.693044
+      },
+      {
+        "iteration": 825,
+        "best_energy": -44303.62576576577,
+        "temperature": 960.693044
+      },
+      {
+        "iteration": 840,
+        "best_energy": -44303.62576576577,
+        "temperature": 960.693044
+      },
+      {
+        "iteration": 855,
+        "best_energy": -44303.62576576577,
+        "temperature": 960.693044
+      },
+      {
+        "iteration": 870,
+        "best_energy": -44303.62576576577,
+        "temperature": 960.693044
+      },
+      {
+        "iteration": 885,
+        "best_energy": -44303.62576576577,
+        "temperature": 960.693044
+      },
+      {
+        "iteration": 900,
+        "best_energy": -44303.62576576577,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 915,
+        "best_energy": -44303.62576576577,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 930,
+        "best_energy": -44303.62576576577,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 945,
+        "best_energy": -44303.62576576577,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 960,
+        "best_energy": -44303.62576576577,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 975,
+        "best_energy": -44303.62576576577,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 990,
+        "best_energy": -44303.62576576577,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 1005,
+        "best_energy": -44303.62576576577,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1020,
+        "best_energy": -44303.62576576577,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1035,
+        "best_energy": -44303.62576576577,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1050,
+        "best_energy": -44303.62576576577,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1065,
+        "best_energy": -44303.62576576577,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1080,
+        "best_energy": -44303.62576576577,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1095,
+        "best_energy": -44303.62576576577,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1110,
+        "best_energy": -44303.62576576577,
+        "temperature": 946.35458
+      },
+      {
+        "iteration": 1125,
+        "best_energy": -44303.62576576577,
+        "temperature": 946.35458
+      },
+      {
+        "iteration": 1140,
+        "best_energy": -44303.62576576577,
+        "temperature": 946.35458
+      },
+      {
+        "iteration": 1155,
+        "best_energy": -44303.62576576577,
+        "temperature": 946.35458
+      },
+      {
+        "iteration": 1170,
+        "best_energy": -44303.62576576577,
+        "temperature": 946.35458
+      },
+      {
+        "iteration": 1185,
+        "best_energy": -44303.62576576577,
+        "temperature": 946.35458
+      },
+      {
+        "iteration": 1200,
+        "best_energy": -44303.62576576577,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1215,
+        "best_energy": -44303.62576576577,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1230,
+        "best_energy": -44303.62576576577,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1245,
+        "best_energy": -44303.62576576577,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1260,
+        "best_energy": -44303.62576576577,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1275,
+        "best_energy": -44303.62576576577,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1290,
+        "best_energy": -44303.62576576577,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1305,
+        "best_energy": -44303.62576576577,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1320,
+        "best_energy": -44303.62576576577,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1335,
+        "best_energy": -44303.62576576577,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1350,
+        "best_energy": -44303.62576576577,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1365,
+        "best_energy": -44303.62576576577,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1380,
+        "best_energy": -44303.62576576577,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1395,
+        "best_energy": -44303.62576576577,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1410,
+        "best_energy": -44303.62576576577,
+        "temperature": 932.230119
+      },
+      {
+        "iteration": 1425,
+        "best_energy": -44303.62576576577,
+        "temperature": 932.230119
+      },
+      {
+        "iteration": 1440,
+        "best_energy": -44303.62576576577,
+        "temperature": 932.230119
+      },
+      {
+        "iteration": 1455,
+        "best_energy": -44303.62576576577,
+        "temperature": 932.230119
+      },
+      {
+        "iteration": 1470,
+        "best_energy": -44303.62576576577,
+        "temperature": 932.230119
+      },
+      {
+        "iteration": 1485,
+        "best_energy": -44303.62576576577,
+        "temperature": 932.230119
+      },
+      {
+        "iteration": 1500,
+        "best_energy": -44303.62576576577,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1515,
+        "best_energy": -44303.62576576577,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1530,
+        "best_energy": -44303.62576576577,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1545,
+        "best_energy": -44303.62576576577,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1560,
+        "best_energy": -44303.62576576577,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1575,
+        "best_energy": -44303.62576576577,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1590,
+        "best_energy": -44303.62576576577,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1605,
+        "best_energy": -44303.62576576577,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1620,
+        "best_energy": -44303.62576576577,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1635,
+        "best_energy": -44303.62576576577,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1650,
+        "best_energy": -44303.62576576577,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1665,
+        "best_energy": -44303.62576576577,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1680,
+        "best_energy": -44303.62576576577,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1695,
+        "best_energy": -44303.62576576577,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1710,
+        "best_energy": -44303.62576576577,
+        "temperature": 918.316468
+      },
+      {
+        "iteration": 1725,
+        "best_energy": -44303.62576576577,
+        "temperature": 918.316468
+      },
+      {
+        "iteration": 1740,
+        "best_energy": -44303.62576576577,
+        "temperature": 918.316468
+      },
+      {
+        "iteration": 1755,
+        "best_energy": -44303.62576576577,
+        "temperature": 918.316468
+      },
+      {
+        "iteration": 1770,
+        "best_energy": -44303.62576576577,
+        "temperature": 918.316468
+      },
+      {
+        "iteration": 1785,
+        "best_energy": -44303.62576576577,
+        "temperature": 918.316468
+      },
+      {
+        "iteration": 1800,
+        "best_energy": -44303.62576576577,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1815,
+        "best_energy": -44303.62576576577,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1830,
+        "best_energy": -44303.62576576577,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1845,
+        "best_energy": -44303.62576576577,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1860,
+        "best_energy": -44303.62576576577,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1875,
+        "best_energy": -44303.62576576577,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1890,
+        "best_energy": -44303.62576576577,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1905,
+        "best_energy": -44303.62576576577,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 1920,
+        "best_energy": -44303.62576576577,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 1935,
+        "best_energy": -44303.62576576577,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 1950,
+        "best_energy": -44303.62576576577,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 1965,
+        "best_energy": -44303.62576576577,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 1980,
+        "best_energy": -44303.62576576577,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 1995,
+        "best_energy": -44303.62576576577,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 2010,
+        "best_energy": -44303.62576576577,
+        "temperature": 904.61048
+      },
+      {
+        "iteration": 2025,
+        "best_energy": -44303.62576576577,
+        "temperature": 904.61048
+      },
+      {
+        "iteration": 2040,
+        "best_energy": -44303.62576576577,
+        "temperature": 904.61048
+      },
+      {
+        "iteration": 2055,
+        "best_energy": -44303.62576576577,
+        "temperature": 904.61048
+      },
+      {
+        "iteration": 2070,
+        "best_energy": -44303.62576576577,
+        "temperature": 904.61048
+      },
+      {
+        "iteration": 2085,
+        "best_energy": -44303.62576576577,
+        "temperature": 904.61048
+      },
+      {
+        "iteration": 2100,
+        "best_energy": -44303.62576576577,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2115,
+        "best_energy": -44303.62576576577,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2130,
+        "best_energy": -44303.62576576577,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2145,
+        "best_energy": -44303.62576576577,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2160,
+        "best_energy": -44303.62576576577,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2175,
+        "best_energy": -44303.62576576577,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2190,
+        "best_energy": -44303.62576576577,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2205,
+        "best_energy": -44303.62576576577,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2220,
+        "best_energy": -44303.62576576577,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2235,
+        "best_energy": -44303.62576576577,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2250,
+        "best_energy": -44303.62576576577,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2265,
+        "best_energy": -44303.62576576577,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2280,
+        "best_energy": -44303.62576576577,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2295,
+        "best_energy": -44303.62576576577,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2310,
+        "best_energy": -44303.62576576577,
+        "temperature": 891.109056
+      },
+      {
+        "iteration": 2325,
+        "best_energy": -44303.62576576577,
+        "temperature": 891.109056
+      },
+      {
+        "iteration": 2340,
+        "best_energy": -44303.62576576577,
+        "temperature": 891.109056
+      },
+      {
+        "iteration": 2355,
+        "best_energy": -44303.62576576577,
+        "temperature": 891.109056
+      },
+      {
+        "iteration": 2370,
+        "best_energy": -44303.62576576577,
+        "temperature": 891.109056
+      },
+      {
+        "iteration": 2385,
+        "best_energy": -44303.62576576577,
+        "temperature": 891.109056
+      },
+      {
+        "iteration": 2400,
+        "best_energy": -44303.62576576577,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2415,
+        "best_energy": -44303.62576576577,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2430,
+        "best_energy": -44303.62576576577,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2445,
+        "best_energy": -44303.62576576577,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2460,
+        "best_energy": -44303.62576576577,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2475,
+        "best_energy": -44303.62576576577,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2490,
+        "best_energy": -44303.62576576577,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2505,
+        "best_energy": -44303.62576576577,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2520,
+        "best_energy": -44303.62576576577,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2535,
+        "best_energy": -44303.62576576577,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2550,
+        "best_energy": -44303.62576576577,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2565,
+        "best_energy": -44303.62576576577,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2580,
+        "best_energy": -44303.62576576577,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2595,
+        "best_energy": -44303.62576576577,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2610,
+        "best_energy": -44303.62576576577,
+        "temperature": 877.809142
+      },
+      {
+        "iteration": 2625,
+        "best_energy": -44303.62576576577,
+        "temperature": 877.809142
+      },
+      {
+        "iteration": 2640,
+        "best_energy": -44303.62576576577,
+        "temperature": 877.809142
+      },
+      {
+        "iteration": 2655,
+        "best_energy": -44303.62576576577,
+        "temperature": 877.809142
+      },
+      {
+        "iteration": 2670,
+        "best_energy": -44303.62576576577,
+        "temperature": 877.809142
+      },
+      {
+        "iteration": 2685,
+        "best_energy": -44303.62576576577,
+        "temperature": 877.809142
+      },
+      {
+        "iteration": 2700,
+        "best_energy": -44303.62576576577,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2715,
+        "best_energy": -44303.62576576577,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2730,
+        "best_energy": -44303.62576576577,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2745,
+        "best_energy": -44303.62576576577,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2760,
+        "best_energy": -44303.62576576577,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2775,
+        "best_energy": -44303.62576576577,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2790,
+        "best_energy": -44303.62576576577,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2805,
+        "best_energy": -44303.62576576577,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2820,
+        "best_energy": -44303.62576576577,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2835,
+        "best_energy": -44303.62576576577,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2850,
+        "best_energy": -44303.62576576577,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2865,
+        "best_energy": -44303.62576576577,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2880,
+        "best_energy": -44303.62576576577,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2895,
+        "best_energy": -44303.62576576577,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2910,
+        "best_energy": -44303.62576576577,
+        "temperature": 864.707731
+      },
+      {
+        "iteration": 2925,
+        "best_energy": -44303.62576576577,
+        "temperature": 864.707731
+      },
+      {
+        "iteration": 2940,
+        "best_energy": -44303.62576576577,
+        "temperature": 864.707731
+      },
+      {
+        "iteration": 2955,
+        "best_energy": -44303.62576576577,
+        "temperature": 864.707731
+      },
+      {
+        "iteration": 2970,
+        "best_energy": -44303.62576576577,
+        "temperature": 864.707731
+      },
+      {
+        "iteration": 2985,
+        "best_energy": -44303.62576576577,
+        "temperature": 864.707731
+      },
+      {
+        "iteration": 3000,
+        "best_energy": -44303.62576576577,
+        "temperature": 860.384192
+      }
+    ],
+    "cold": [
+      {
+        "iteration": 0,
+        "best_energy": -7383.937627627627,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 15,
+        "best_energy": -7383.937627627627,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 30,
+        "best_energy": -7383.937627627627,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 45,
+        "best_energy": -7383.937627627627,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 60,
+        "best_energy": -7383.937627627627,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 75,
+        "best_energy": -7383.937627627627,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 90,
+        "best_energy": -7383.937627627627,
+        "temperature": 1000.0
+      },
+      {
+        "iteration": 105,
+        "best_energy": -7383.937627627627,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 120,
+        "best_energy": -7383.937627627627,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 135,
+        "best_energy": -7383.937627627627,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 150,
+        "best_energy": -7383.937627627627,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 165,
+        "best_energy": -7383.937627627627,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 180,
+        "best_energy": -7383.937627627627,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 195,
+        "best_energy": -7383.937627627627,
+        "temperature": 995.0
+      },
+      {
+        "iteration": 210,
+        "best_energy": -7383.937627627627,
+        "temperature": 990.025
+      },
+      {
+        "iteration": 225,
+        "best_energy": -7383.937627627627,
+        "temperature": 990.025
+      },
+      {
+        "iteration": 240,
+        "best_energy": -7383.937627627627,
+        "temperature": 990.025
+      },
+      {
+        "iteration": 255,
+        "best_energy": -7383.937627627627,
+        "temperature": 990.025
+      },
+      {
+        "iteration": 270,
+        "best_energy": -7383.937627627627,
+        "temperature": 990.025
+      },
+      {
+        "iteration": 285,
+        "best_energy": -7383.937627627627,
+        "temperature": 990.025
+      },
+      {
+        "iteration": 300,
+        "best_energy": -7383.937627627627,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 315,
+        "best_energy": -7383.937627627627,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 330,
+        "best_energy": -7383.937627627627,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 345,
+        "best_energy": -7383.937627627627,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 360,
+        "best_energy": -7383.937627627627,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 375,
+        "best_energy": -7383.937627627627,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 390,
+        "best_energy": -7383.937627627627,
+        "temperature": 985.074875
+      },
+      {
+        "iteration": 405,
+        "best_energy": -7383.937627627627,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 420,
+        "best_energy": -7383.937627627627,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 435,
+        "best_energy": -7383.937627627627,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 450,
+        "best_energy": -7383.937627627627,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 465,
+        "best_energy": -7383.937627627627,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 480,
+        "best_energy": -7383.937627627627,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 495,
+        "best_energy": -7383.937627627627,
+        "temperature": 980.149501
+      },
+      {
+        "iteration": 510,
+        "best_energy": -7383.937627627627,
+        "temperature": 975.248753
+      },
+      {
+        "iteration": 525,
+        "best_energy": -7383.937627627627,
+        "temperature": 975.248753
+      },
+      {
+        "iteration": 540,
+        "best_energy": -7383.937627627627,
+        "temperature": 975.248753
+      },
+      {
+        "iteration": 555,
+        "best_energy": -7383.937627627627,
+        "temperature": 975.248753
+      },
+      {
+        "iteration": 570,
+        "best_energy": -7383.937627627627,
+        "temperature": 975.248753
+      },
+      {
+        "iteration": 585,
+        "best_energy": -7383.937627627627,
+        "temperature": 975.248753
+      },
+      {
+        "iteration": 600,
+        "best_energy": -7383.937627627627,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 615,
+        "best_energy": -7383.937627627627,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 630,
+        "best_energy": -7383.937627627627,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 645,
+        "best_energy": -7383.937627627627,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 660,
+        "best_energy": -7383.937627627627,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 675,
+        "best_energy": -7383.937627627627,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 690,
+        "best_energy": -7383.937627627627,
+        "temperature": 970.372509
+      },
+      {
+        "iteration": 705,
+        "best_energy": -7383.937627627627,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 720,
+        "best_energy": -7383.937627627627,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 735,
+        "best_energy": -7383.937627627627,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 750,
+        "best_energy": -7383.937627627627,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 765,
+        "best_energy": -7383.937627627627,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 780,
+        "best_energy": -7383.937627627627,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 795,
+        "best_energy": -7383.937627627627,
+        "temperature": 965.520647
+      },
+      {
+        "iteration": 810,
+        "best_energy": -7383.937627627627,
+        "temperature": 960.693044
+      },
+      {
+        "iteration": 825,
+        "best_energy": -7383.937627627627,
+        "temperature": 960.693044
+      },
+      {
+        "iteration": 840,
+        "best_energy": -7383.937627627627,
+        "temperature": 960.693044
+      },
+      {
+        "iteration": 855,
+        "best_energy": -7383.937627627627,
+        "temperature": 960.693044
+      },
+      {
+        "iteration": 870,
+        "best_energy": -7383.937627627627,
+        "temperature": 960.693044
+      },
+      {
+        "iteration": 885,
+        "best_energy": -7383.937627627627,
+        "temperature": 960.693044
+      },
+      {
+        "iteration": 900,
+        "best_energy": -7383.937627627627,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 915,
+        "best_energy": -7383.937627627627,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 930,
+        "best_energy": -7383.937627627627,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 945,
+        "best_energy": -7383.937627627627,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 960,
+        "best_energy": -7383.937627627627,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 975,
+        "best_energy": -7383.937627627627,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 990,
+        "best_energy": -7383.937627627627,
+        "temperature": 955.889578
+      },
+      {
+        "iteration": 1005,
+        "best_energy": -7383.937627627627,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1020,
+        "best_energy": -7383.937627627627,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1035,
+        "best_energy": -7383.937627627627,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1050,
+        "best_energy": -7383.937627627627,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1065,
+        "best_energy": -7383.937627627627,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1080,
+        "best_energy": -7383.937627627627,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1095,
+        "best_energy": -7383.937627627627,
+        "temperature": 951.11013
+      },
+      {
+        "iteration": 1110,
+        "best_energy": -7383.937627627627,
+        "temperature": 946.35458
+      },
+      {
+        "iteration": 1125,
+        "best_energy": -7383.937627627627,
+        "temperature": 946.35458
+      },
+      {
+        "iteration": 1140,
+        "best_energy": -7383.937627627627,
+        "temperature": 946.35458
+      },
+      {
+        "iteration": 1155,
+        "best_energy": -7383.937627627627,
+        "temperature": 946.35458
+      },
+      {
+        "iteration": 1170,
+        "best_energy": -7383.937627627627,
+        "temperature": 946.35458
+      },
+      {
+        "iteration": 1185,
+        "best_energy": -7383.937627627627,
+        "temperature": 946.35458
+      },
+      {
+        "iteration": 1200,
+        "best_energy": -7383.937627627627,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1215,
+        "best_energy": -7383.937627627627,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1230,
+        "best_energy": -7383.937627627627,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1245,
+        "best_energy": -7383.937627627627,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1260,
+        "best_energy": -7383.937627627627,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1275,
+        "best_energy": -7383.937627627627,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1290,
+        "best_energy": -7383.937627627627,
+        "temperature": 941.622807
+      },
+      {
+        "iteration": 1305,
+        "best_energy": -7383.937627627627,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1320,
+        "best_energy": -7383.937627627627,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1335,
+        "best_energy": -7383.937627627627,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1350,
+        "best_energy": -7383.937627627627,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1365,
+        "best_energy": -7383.937627627627,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1380,
+        "best_energy": -7383.937627627627,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1395,
+        "best_energy": -7383.937627627627,
+        "temperature": 936.914693
+      },
+      {
+        "iteration": 1410,
+        "best_energy": -7383.937627627627,
+        "temperature": 932.230119
+      },
+      {
+        "iteration": 1425,
+        "best_energy": -7383.937627627627,
+        "temperature": 932.230119
+      },
+      {
+        "iteration": 1440,
+        "best_energy": -7383.937627627627,
+        "temperature": 932.230119
+      },
+      {
+        "iteration": 1455,
+        "best_energy": -7383.937627627627,
+        "temperature": 932.230119
+      },
+      {
+        "iteration": 1470,
+        "best_energy": -7383.937627627627,
+        "temperature": 932.230119
+      },
+      {
+        "iteration": 1485,
+        "best_energy": -7383.937627627627,
+        "temperature": 932.230119
+      },
+      {
+        "iteration": 1500,
+        "best_energy": -7383.937627627627,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1515,
+        "best_energy": -7383.937627627627,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1530,
+        "best_energy": -7383.937627627627,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1545,
+        "best_energy": -7383.937627627627,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1560,
+        "best_energy": -7383.937627627627,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1575,
+        "best_energy": -7383.937627627627,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1590,
+        "best_energy": -7383.937627627627,
+        "temperature": 927.568969
+      },
+      {
+        "iteration": 1605,
+        "best_energy": -7383.937627627627,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1620,
+        "best_energy": -7383.937627627627,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1635,
+        "best_energy": -7383.937627627627,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1650,
+        "best_energy": -7383.937627627627,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1665,
+        "best_energy": -7383.937627627627,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1680,
+        "best_energy": -7383.937627627627,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1695,
+        "best_energy": -7383.937627627627,
+        "temperature": 922.931124
+      },
+      {
+        "iteration": 1710,
+        "best_energy": -7383.937627627627,
+        "temperature": 918.316468
+      },
+      {
+        "iteration": 1725,
+        "best_energy": -7383.937627627627,
+        "temperature": 918.316468
+      },
+      {
+        "iteration": 1740,
+        "best_energy": -7383.937627627627,
+        "temperature": 918.316468
+      },
+      {
+        "iteration": 1755,
+        "best_energy": -7383.937627627627,
+        "temperature": 918.316468
+      },
+      {
+        "iteration": 1770,
+        "best_energy": -7383.937627627627,
+        "temperature": 918.316468
+      },
+      {
+        "iteration": 1785,
+        "best_energy": -7383.937627627627,
+        "temperature": 918.316468
+      },
+      {
+        "iteration": 1800,
+        "best_energy": -7383.937627627627,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1815,
+        "best_energy": -7383.937627627627,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1830,
+        "best_energy": -7383.937627627627,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1845,
+        "best_energy": -7383.937627627627,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1860,
+        "best_energy": -7383.937627627627,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1875,
+        "best_energy": -7383.937627627627,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1890,
+        "best_energy": -7383.937627627627,
+        "temperature": 913.724886
+      },
+      {
+        "iteration": 1905,
+        "best_energy": -7383.937627627627,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 1920,
+        "best_energy": -7383.937627627627,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 1935,
+        "best_energy": -7383.937627627627,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 1950,
+        "best_energy": -7383.937627627627,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 1965,
+        "best_energy": -7383.937627627627,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 1980,
+        "best_energy": -7383.937627627627,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 1995,
+        "best_energy": -7383.937627627627,
+        "temperature": 909.156262
+      },
+      {
+        "iteration": 2010,
+        "best_energy": -7383.937627627627,
+        "temperature": 904.61048
+      },
+      {
+        "iteration": 2025,
+        "best_energy": -7383.937627627627,
+        "temperature": 904.61048
+      },
+      {
+        "iteration": 2040,
+        "best_energy": -7383.937627627627,
+        "temperature": 904.61048
+      },
+      {
+        "iteration": 2055,
+        "best_energy": -7383.937627627627,
+        "temperature": 904.61048
+      },
+      {
+        "iteration": 2070,
+        "best_energy": -7383.937627627627,
+        "temperature": 904.61048
+      },
+      {
+        "iteration": 2085,
+        "best_energy": -7383.937627627627,
+        "temperature": 904.61048
+      },
+      {
+        "iteration": 2100,
+        "best_energy": -7383.937627627627,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2115,
+        "best_energy": -7383.937627627627,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2130,
+        "best_energy": -7383.937627627627,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2145,
+        "best_energy": -7383.937627627627,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2160,
+        "best_energy": -7383.937627627627,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2175,
+        "best_energy": -7383.937627627627,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2190,
+        "best_energy": -7383.937627627627,
+        "temperature": 900.087428
+      },
+      {
+        "iteration": 2205,
+        "best_energy": -7383.937627627627,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2220,
+        "best_energy": -7383.937627627627,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2235,
+        "best_energy": -7383.937627627627,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2250,
+        "best_energy": -7383.937627627627,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2265,
+        "best_energy": -7383.937627627627,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2280,
+        "best_energy": -7383.937627627627,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2295,
+        "best_energy": -7383.937627627627,
+        "temperature": 895.586991
+      },
+      {
+        "iteration": 2310,
+        "best_energy": -7383.937627627627,
+        "temperature": 891.109056
+      },
+      {
+        "iteration": 2325,
+        "best_energy": -7383.937627627627,
+        "temperature": 891.109056
+      },
+      {
+        "iteration": 2340,
+        "best_energy": -7383.937627627627,
+        "temperature": 891.109056
+      },
+      {
+        "iteration": 2355,
+        "best_energy": -7383.937627627627,
+        "temperature": 891.109056
+      },
+      {
+        "iteration": 2370,
+        "best_energy": -7383.937627627627,
+        "temperature": 891.109056
+      },
+      {
+        "iteration": 2385,
+        "best_energy": -7383.937627627627,
+        "temperature": 891.109056
+      },
+      {
+        "iteration": 2400,
+        "best_energy": -7383.937627627627,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2415,
+        "best_energy": -7383.937627627627,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2430,
+        "best_energy": -7383.937627627627,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2445,
+        "best_energy": -7383.937627627627,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2460,
+        "best_energy": -7383.937627627627,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2475,
+        "best_energy": -7383.937627627627,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2490,
+        "best_energy": -7383.937627627627,
+        "temperature": 886.653511
+      },
+      {
+        "iteration": 2505,
+        "best_energy": -7383.937627627627,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2520,
+        "best_energy": -7383.937627627627,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2535,
+        "best_energy": -7383.937627627627,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2550,
+        "best_energy": -7383.937627627627,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2565,
+        "best_energy": -7383.937627627627,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2580,
+        "best_energy": -7383.937627627627,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2595,
+        "best_energy": -7383.937627627627,
+        "temperature": 882.220243
+      },
+      {
+        "iteration": 2610,
+        "best_energy": -7383.937627627627,
+        "temperature": 877.809142
+      },
+      {
+        "iteration": 2625,
+        "best_energy": -7383.937627627627,
+        "temperature": 877.809142
+      },
+      {
+        "iteration": 2640,
+        "best_energy": -7383.937627627627,
+        "temperature": 877.809142
+      },
+      {
+        "iteration": 2655,
+        "best_energy": -7383.937627627627,
+        "temperature": 877.809142
+      },
+      {
+        "iteration": 2670,
+        "best_energy": -7383.937627627627,
+        "temperature": 877.809142
+      },
+      {
+        "iteration": 2685,
+        "best_energy": -7383.937627627627,
+        "temperature": 877.809142
+      },
+      {
+        "iteration": 2700,
+        "best_energy": -7383.937627627627,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2715,
+        "best_energy": -7383.937627627627,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2730,
+        "best_energy": -7383.937627627627,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2745,
+        "best_energy": -7383.937627627627,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2760,
+        "best_energy": -7383.937627627627,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2775,
+        "best_energy": -7383.937627627627,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2790,
+        "best_energy": -7383.937627627627,
+        "temperature": 873.420096
+      },
+      {
+        "iteration": 2805,
+        "best_energy": -7383.937627627627,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2820,
+        "best_energy": -7383.937627627627,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2835,
+        "best_energy": -7383.937627627627,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2850,
+        "best_energy": -7383.937627627627,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2865,
+        "best_energy": -7383.937627627627,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2880,
+        "best_energy": -7383.937627627627,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2895,
+        "best_energy": -7383.937627627627,
+        "temperature": 869.052996
+      },
+      {
+        "iteration": 2910,
+        "best_energy": -7383.937627627627,
+        "temperature": 864.707731
+      },
+      {
+        "iteration": 2925,
+        "best_energy": -7383.937627627627,
+        "temperature": 864.707731
+      },
+      {
+        "iteration": 2940,
+        "best_energy": -7383.937627627627,
+        "temperature": 864.707731
+      },
+      {
+        "iteration": 2955,
+        "best_energy": -7383.937627627627,
+        "temperature": 864.707731
+      },
+      {
+        "iteration": 2970,
+        "best_energy": -7383.937627627627,
+        "temperature": 864.707731
+      },
+      {
+        "iteration": 2985,
+        "best_energy": -7383.937627627627,
+        "temperature": 864.707731
+      },
+      {
+        "iteration": 3000,
+        "best_energy": -7383.937627627627,
+        "temperature": 860.384192
+      }
+    ]
+  },
+  "lp_invoked": false,
+  "runtime_s": 0.0466
+}

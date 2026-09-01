@@ -1,0 +1,20 @@
+parameter,value,unit,note
+n_modules_toy,4,-,Toy case
+n_modules_realistic,6,-,Realistic case
+n_modules_q144,4,-,100-parametre q144
+n_modules_q168,4,-,100-parametre q168
+n_modules_q192,6,-,100-parametre q192
+module_rated_power_mw,5.0,MW,representative PEM module
+n_levels_toy,3.0,-,off/mid/high
+n_levels_realistic,4.0,-,off/low/mid/high
+level_0_power_mw,0.0,MW,off
+level_1_power_mw,2.0,MW,low (40%)
+level_2_power_mw,3.5,MW,mid (70%)
+level_3_power_mw,5.0,MW,high (100%)
+level_0_eff_kg_per_mwh,0.0,kg/MWh,
+level_1_eff_kg_per_mwh,18.0,kg/MWh,low load slight derating
+level_2_eff_kg_per_mwh,19.5,kg/MWh,peak efficiency
+level_3_eff_kg_per_mwh,18.5,kg/MWh,nominal
+cold_start_cost_gbp,300.0,GBP,electrode degradation proxy
+min_uptime_hours,2.0,h,
+min_downtime_hours,1.0,h,

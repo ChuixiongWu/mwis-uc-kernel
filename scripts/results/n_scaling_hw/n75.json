@@ -1,0 +1,39 @@
+{
+  "n_atoms_requested": 75,
+  "n_atoms_actual": 75,
+  "date": "2026-04-09",
+  "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/6e3af79e-1eb7-424e-bbed-4899849752b3",
+  "n_shots": 200,
+  "status": "optimal",
+  "aws_failure_reason": null,
+  "n_valid_shots": 91,
+  "n_atom_loss": 109,
+  "valid_rate": 0.455,
+  "objective": 8784.85,
+  "n_selected": 17,
+  "ahs_layout": {
+    "broken_edges": [],
+    "broken_edge_count": 0,
+    "n_atoms": 75,
+    "fov_ok": true,
+    "x_max": 40.0
+  },
+  "local_layout_diagnostic": {
+    "x_max": 40.0,
+    "y_max": 64.0,
+    "min_spacing": 5.0,
+    "broken_edge_count": 0,
+    "fov_ok": true,
+    "atom_count_ok": true,
+    "all_ok": true
+  },
+  "ahs_params": {
+    "omega_max": 8000000.0,
+    "det_start": -30000000.0,
+    "det_end": 30000000.0,
+    "delta_local_peak": -125000000.0,
+    "T": 4e-06,
+    "plateau": true
+  },
+  "recorded_at": "2026-07-03T14:44:15Z"
+}

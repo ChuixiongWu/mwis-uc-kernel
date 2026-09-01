@@ -1,0 +1,20 @@
+parameter,value,unit,note
+n_modules_toy,2,-,
+n_modules_realistic,4,-,
+n_modules_q144,2,-,
+n_modules_q168,3,-,
+n_modules_q192,2,-,
+module_rated_power_mw,2.0,MW,PEM fuel cell
+n_levels_toy,3.0,-,
+n_levels_realistic,4.0,-,
+level_0_power_mw,0.0,MW,
+level_1_power_mw,0.8,MW,
+level_2_power_mw,1.4,MW,
+level_3_power_mw,2.0,MW,
+level_0_h2_use_kg_per_mwh,0.0,kg/MWh,
+level_1_h2_use_kg_per_mwh,62.0,kg/MWh,~50% electrical efficiency
+level_2_h2_use_kg_per_mwh,58.0,kg/MWh,peak efficiency
+level_3_h2_use_kg_per_mwh,60.0,kg/MWh,
+cold_start_cost_gbp,150.0,GBP,
+min_uptime_hours,1.0,h,
+min_downtime_hours,1.0,h,

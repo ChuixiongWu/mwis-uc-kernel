@@ -1,0 +1,12 @@
+parameter,value
+case_name,q192
+n_electrolyzers,6
+n_fuel_cells,2
+n_battery,1
+n_hours,24
+n_scenarios,100
+n_levels_el,4
+n_levels_fc,4
+n_levels_bess,4
+n_levels_grid,4
+wind_capacity_mw,30

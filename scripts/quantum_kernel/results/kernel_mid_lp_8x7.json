@@ -1,0 +1,106 @@
+{
+  "selection": {
+    "selector": "lp_fractional",
+    "reason": "lp_fractional",
+    "start_hour": 10,
+    "t_window": 7,
+    "hours": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "score": 20.0,
+    "diagnostics": {
+      "lp_fractional_mass_by_hour": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.0,
+        4.0,
+        4.0
+      ]
+    }
+  },
+  "kernel": {
+    "N_mod": 8,
+    "T": 7,
+    "s": 4.01,
+    "R_b": 8.0,
+    "n_atoms": 56,
+    "n_edges": 181,
+    "max_modules_per_hour": 4,
+    "effective_K": 4,
+    "treewidth_upper_bound": 11
+  },
+  "embedding": {
+    "n_target": 181,
+    "n_missing": 0,
+    "n_spurious": 0,
+    "embeddable": true,
+    "sample_missing": [],
+    "sample_spurious": [],
+    "min_spacing_um": 4.01,
+    "bb_x": 24.06,
+    "bb_y": 28.07,
+    "fits_fov": true,
+    "fits_atoms": true,
+    "spacing_ok": true
+  },
+  "exact": {
+    "success": true,
+    "optimal_value": 1204.8000000000006,
+    "n_selected": 12,
+    "selected_nodes": [
+      "x_0_2",
+      "x_0_4",
+      "x_0_6",
+      "x_2_2",
+      "x_2_4",
+      "x_2_6",
+      "x_4_2",
+      "x_4_4",
+      "x_5_6",
+      "x_7_2",
+      "x_7_4",
+      "x_7_6"
+    ],
+    "runtime_s": 0.0021131038665771484
+  },
+  "greedy": {
+    "value": 1174.0000000000002,
+    "n_selected": 8,
+    "selected_nodes": [
+      "x_2_5",
+      "x_2_3",
+      "x_4_5",
+      "x_6_5",
+      "x_6_3",
+      "x_4_3",
+      "x_0_3",
+      "x_0_5"
+    ]
+  },
+  "day": "2026-04-09"
+}

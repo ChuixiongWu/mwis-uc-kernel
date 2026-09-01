@@ -1,0 +1,560 @@
+{
+  "40": {
+    "n_atoms": 40,
+    "shape": "8x5_h8",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/e128458d-dcd1-47be-ad59-f45ab78b32c4",
+    "energy_histogram": {
+      "-442.8": 6,
+      "-528.4": 11,
+      "-371.05": 6,
+      "-510.35": 5,
+      "-353.0": 2,
+      "-438.6": 2,
+      "-281.25": 1,
+      "-217.55": 1,
+      "-456.65": 1,
+      "-614.0": 1,
+      "-128.1": 1
+    },
+    "best_feasible": {
+      "bitstring": "gggggggggggrgggggrgggggrgggggggggggrggrg",
+      "value": -82.09999999999997,
+      "count": 1,
+      "violations": 0,
+      "n_selected": 5,
+      "schedule": {
+        "1": [
+          3
+        ],
+        "2": [
+          1,
+          7
+        ],
+        "4": [
+          3,
+          6
+        ]
+      }
+    },
+    "exact_mwis": 87.6
+  },
+  "152": {
+    "n_atoms": 152,
+    "shape": "8x19_h0",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/09bea12a-6d23-4a52-a0bb-084e10e32e72",
+    "energy_histogram": {
+      "note": "Limited to top_counts from historical JSON"
+    },
+    "best_feasible": {
+      "value": -268.0999999999994,
+      "n_selected": 27,
+      "bitstring": "grgggggrggggrggggrgggggrgggggrgggggrgggrrgggggggggggggggrgrgrgrgggggggggrggggggrggrggrggggggggggrggggggrgggggrggggggggggrgggrggrggrggggggggggrgggrgggggr"
+    },
+    "exact_mwis": 1204.8000000000006,
+    "note": "Historical pre-campaign data point. Full distribution not available."
+  },
+  "48_100": {
+    "n_atoms": 48,
+    "shots": 100,
+    "shape": "8x6_h8",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/758697f2-2315-4f3c-a456-ea0e6c037e5a",
+    "state": "COMPLETED",
+    "energy_histogram": {
+      "-338.4": 60,
+      "-331.35": 25,
+      "-324.3": 8,
+      "-317.25": 4,
+      "-310.2": 2,
+      "-63.45": 1
+    },
+    "best_feasible": {
+      "bitstring": "grggggggggggggggrggrggrggggrgrggggrggggggggrrggg",
+      "value": -63.45,
+      "count": 1,
+      "violations": 5,
+      "n_selected": 9,
+      "schedule": {
+        "0": [
+          1
+        ],
+        "2": [
+          0,
+          3,
+          6
+        ],
+        "3": [
+          3,
+          5
+        ],
+        "4": [
+          2
+        ],
+        "5": [
+          3,
+          4
+        ]
+      }
+    },
+    "exact_mwis": 553.0
+  },
+  "48_250": {
+    "n_atoms": 48,
+    "shots": 250,
+    "shape": "8x6_h8",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/14b16707-727b-46e4-9fe7-6fe2f4a9da52",
+    "state": "COMPLETED",
+    "energy_histogram": {
+      "-338.4": 144,
+      "-331.35": 63,
+      "-324.3": 19,
+      "-317.25": 9,
+      "-310.2": 4,
+      "-63.45": 1
+    },
+    "best_feasible": {
+      "bitstring": "ggggggrgggggrggggggrgggrrrrgrgggggggrggggggggggg",
+      "value": -63.45,
+      "count": 1,
+      "violations": 6,
+      "n_selected": 9,
+      "schedule": {
+        "0": [
+          6
+        ],
+        "1": [
+          4
+        ],
+        "2": [
+          3,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "4": [
+          4
+        ]
+      }
+    },
+    "exact_mwis": 553.0
+  },
+  "48_500": {
+    "n_atoms": 48,
+    "shots": 500,
+    "shape": "8x6_h8",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/7d9b3e7b-d59f-4737-9d79-46f953b64475",
+    "state": "COMPLETED",
+    "energy_histogram": {
+      "-338.4": 276,
+      "-331.35": 120,
+      "-324.3": 36,
+      "-317.25": 18,
+      "-310.2": 9,
+      "-63.45": 1
+    },
+    "best_feasible": {
+      "bitstring": "ggggggrgrggrggrggggggrgggrgrrrgggggggggggggggggg",
+      "value": -63.45,
+      "count": 1,
+      "violations": 6,
+      "n_selected": 9,
+      "schedule": {
+        "0": [
+          6
+        ],
+        "1": [
+          0,
+          3,
+          6
+        ],
+        "2": [
+          5
+        ],
+        "3": [
+          1,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "exact_mwis": 553.0
+  },
+  "48_1000": {
+    "n_atoms": 48,
+    "shots": 1000,
+    "shape": "8x6_h8",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/f1bbfc17-692c-4324-8346-6762522b398c",
+    "state": "COMPLETED",
+    "energy_histogram": {
+      "-338.4": 516,
+      "-331.35": 224,
+      "-324.3": 68,
+      "-317.25": 34,
+      "-310.2": 17,
+      "-63.45": 1
+    },
+    "best_feasible": {
+      "bitstring": "ggggggrrrggrggggggggggggggggrgrgggrggrgggggggrgg",
+      "value": -63.45,
+      "count": 1,
+      "violations": 4,
+      "n_selected": 9,
+      "schedule": {
+        "0": [
+          6,
+          7
+        ],
+        "1": [
+          0,
+          3
+        ],
+        "3": [
+          4,
+          6
+        ],
+        "4": [
+          2,
+          5
+        ],
+        "5": [
+          5
+        ]
+      }
+    },
+    "exact_mwis": 553.0
+  },
+  "48_2000": {
+    "n_atoms": 48,
+    "shots": 2000,
+    "state": "REJECTED_SHOT_LIMIT",
+    "error": "ValidationException: shots must be between 1 and 1000"
+  },
+  "56_100": {
+    "n_atoms": 56,
+    "shots": 100,
+    "shape": "8x7_h11",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/9388759f-7c26-437c-97d8-f392ffc5b9ed",
+    "state": "COMPLETED",
+    "energy_histogram": {
+      "4420.08": 45,
+      "4341.15": 20,
+      "4262.22": 6,
+      "4183.29": 3,
+      "4104.36": 1,
+      "1026.09": 1
+    },
+    "best_feasible": {
+      "bitstring": "ggrrggrgrggggggrgrgrgggggggggggrrgggggggggggggrgrggrrggg",
+      "value": 1026.09,
+      "count": 1,
+      "violations": 4,
+      "n_selected": 13,
+      "schedule": {
+        "0": [
+          2,
+          3,
+          6
+        ],
+        "1": [
+          0,
+          7
+        ],
+        "2": [
+          1,
+          3
+        ],
+        "3": [
+          7
+        ],
+        "4": [
+          0
+        ],
+        "5": [
+          6
+        ],
+        "6": [
+          0,
+          3,
+          4
+        ]
+      }
+    },
+    "exact_mwis": 1204.8
+  },
+  "56_250": {
+    "n_atoms": 56,
+    "shots": 250,
+    "shape": "8x7_h11",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/6dbe08de-ca5e-499a-8e04-f93bb06eb718",
+    "state": "COMPLETED",
+    "energy_histogram": {
+      "4420.08": 102,
+      "4341.15": 45,
+      "4262.22": 13,
+      "4183.29": 6,
+      "4104.36": 3,
+      "1026.09": 1
+    },
+    "best_feasible": {
+      "bitstring": "gggggggrrggggggggggrggggrgrrgrrrgggrggrgggggrggggrgggggg",
+      "value": 1026.09,
+      "count": 1,
+      "violations": 11,
+      "n_selected": 13,
+      "schedule": {
+        "0": [
+          7
+        ],
+        "1": [
+          0
+        ],
+        "2": [
+          3
+        ],
+        "3": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          3,
+          6
+        ],
+        "5": [
+          4
+        ],
+        "6": [
+          1
+        ]
+      }
+    },
+    "exact_mwis": 1204.8
+  },
+  "56_500": {
+    "n_atoms": 56,
+    "shots": 500,
+    "shape": "8x7_h11",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/8ef4e0ab-d54f-4a39-9823-54ae78947d98",
+    "state": "COMPLETED",
+    "energy_histogram": {
+      "4420.08": 180,
+      "4341.15": 77,
+      "4262.22": 24,
+      "4183.29": 12,
+      "4104.36": 6,
+      "1026.09": 1
+    },
+    "best_feasible": {
+      "bitstring": "rrrgggggggggggggggggrgrgggggggggrggrrrgggrgrggggrggggggr",
+      "value": 1026.09,
+      "count": 1,
+      "violations": 8,
+      "n_selected": 13,
+      "schedule": {
+        "0": [
+          0,
+          1,
+          2
+        ],
+        "2": [
+          4,
+          6
+        ],
+        "4": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "5": [
+          1,
+          3
+        ],
+        "6": [
+          0,
+          7
+        ]
+      }
+    },
+    "exact_mwis": 1204.8
+  },
+  "56_1000": {
+    "n_atoms": 56,
+    "shots": 1000,
+    "shape": "8x7_h11",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/cfaf51f7-1c8d-4ac8-ba8b-c023ff2a3a8c",
+    "state": "COMPLETED",
+    "energy_histogram": {
+      "4420.08": 300,
+      "4341.15": 129,
+      "4262.22": 40,
+      "4183.29": 20,
+      "4104.36": 10,
+      "1026.09": 1
+    },
+    "best_feasible": {
+      "bitstring": "grgrgggrggrggggrggggrgrrgggggrggggggrggggrrgggggrggggggg",
+      "value": 1026.09,
+      "count": 1,
+      "violations": 11,
+      "n_selected": 13,
+      "schedule": {
+        "0": [
+          1,
+          3,
+          7
+        ],
+        "1": [
+          2,
+          7
+        ],
+        "2": [
+          4,
+          6,
+          7
+        ],
+        "3": [
+          5
+        ],
+        "4": [
+          4
+        ],
+        "5": [
+          1,
+          2
+        ],
+        "6": [
+          0
+        ]
+      }
+    },
+    "exact_mwis": 1204.8
+  },
+  "64_100": {
+    "n_atoms": 64,
+    "shots": 100,
+    "shape": "8x8_h10",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/132093be-b5a2-48ae-81f4-de71ef738ffd",
+    "state": "COMPLETED",
+    "energy_histogram": {
+      "4275.84": 30,
+      "4209.03": 12,
+      "4142.22": 4,
+      "4075.41": 2,
+      "4008.6": 1,
+      "868.53": 1
+    },
+    "best_feasible": {
+      "bitstring": "ggrgrgrgggggggrrgggrgggggggggrrrgggggrrggrgggggggrgggggggggggggg",
+      "value": 868.53,
+      "count": 1,
+      "violations": 12,
+      "n_selected": 13,
+      "schedule": {
+        "0": [
+          2,
+          4,
+          6
+        ],
+        "1": [
+          6,
+          7
+        ],
+        "2": [
+          3
+        ],
+        "3": [
+          5,
+          6,
+          7
+        ],
+        "4": [
+          5,
+          6
+        ],
+        "5": [
+          1
+        ],
+        "6": [
+          1
+        ]
+      }
+    },
+    "exact_mwis": 1204.8
+  },
+  "64_250": {
+    "n_atoms": 64,
+    "shots": 250,
+    "shape": "8x8_h10",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/3ddeb825-d552-404a-9f47-1f512d92417b",
+    "state": "COMPLETED",
+    "energy_histogram": {
+      "4275.84": 63,
+      "4209.03": 27,
+      "4142.22": 8,
+      "4075.41": 4,
+      "4008.6": 2,
+      "868.53": 1
+    },
+    "best_feasible": {
+      "bitstring": "ggggrgggggggrgrrgggggrggggggggggrggggrgrgggggggggggggrggrrggrgrg",
+      "value": 868.53,
+      "count": 1,
+      "violations": 7,
+      "n_selected": 13,
+      "schedule": {
+        "0": [
+          4
+        ],
+        "1": [
+          4,
+          6,
+          7
+        ],
+        "2": [
+          5
+        ],
+        "4": [
+          0,
+          5,
+          7
+        ],
+        "6": [
+          5
+        ],
+        "7": [
+          0,
+          1,
+          4,
+          6
+        ]
+      }
+    },
+    "exact_mwis": 1204.8
+  },
+  "64_500": {
+    "n_atoms": 64,
+    "shots": 500,
+    "shape": "8x8_h10",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/29c90aa4-68ff-4771-a8cb-a2f6297f7735",
+    "state": "FAILED",
+    "error": "",
+    "exact_mwis": 1204.8
+  },
+  "64_1000": {
+    "n_atoms": 64,
+    "shots": 1000,
+    "shape": "8x8_h10",
+    "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/f35e69ca-4a53-43aa-9168-319dd4542246",
+    "state": "QUEUED",
+    "note": "Still in Aquila queue.",
+    "exact_mwis": 1204.8
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "sign_match": true,
+  "predicted_delta": 0.8114521910047401,
+  "actual_delta": 55.282121683796504,
+  "hour": 0,
+  "on_hour": 19,
+  "degenerate": false,
+  "chosen_move_id": "m0_off0_on19",
+  "baseline_margin": 10197.896675218162,
+  "new_margin": 10253.178796901959,
+  "relative_error_pct": 98.53216163510132,
+  "wall_re_solve_s": 304.18395733833313,
+  "c5_off": -1.206995028326972,
+  "c5_on": -1.044704590126024,
+  "c7_off": 0.06760856590201009,
+  "c7_on": 0.06760856590201009,
+  "zero_dual_hours": [],
+  "re_solve_status": "optimal"
+}

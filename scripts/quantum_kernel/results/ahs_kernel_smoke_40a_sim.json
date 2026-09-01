@@ -1,0 +1,222 @@
+{
+  "n_atoms": 40,
+  "n_mod": 4,
+  "t_window": 10,
+  "day": "2026-04-09",
+  "hour_offset": 7,
+  "hour_end": 16,
+  "reference_policy": "chronological_fill",
+  "target_on_hours": 114,
+  "graph": {
+    "n_nodes": 40,
+    "n_edges": 120,
+    "density": 0.15384615384615385,
+    "weight_min": 250.75,
+    "weight_max": 599.5,
+    "weight_mean": 426.395
+  },
+  "mwis_exact_objective": 4486.5,
+  "mwis_exact_n_selected": 10,
+  "mwis_exact_status": "optimal",
+  "mwis_exact_selected": [
+    {
+      "node": "off_m0_h7",
+      "module": 0,
+      "hour": 7,
+      "weight": 580.0
+    },
+    {
+      "node": "off_m0_h9",
+      "module": 0,
+      "hour": 9,
+      "weight": 531.95
+    },
+    {
+      "node": "off_m0_h11",
+      "module": 0,
+      "hour": 11,
+      "weight": 476.25
+    },
+    {
+      "node": "off_m0_h13",
+      "module": 0,
+      "hour": 13,
+      "weight": 340.05
+    },
+    {
+      "node": "off_m0_h16",
+      "module": 0,
+      "hour": 16,
+      "weight": 315.0
+    },
+    {
+      "node": "off_m3_h7",
+      "module": 3,
+      "hour": 7,
+      "weight": 580.0
+    },
+    {
+      "node": "off_m3_h9",
+      "module": 3,
+      "hour": 9,
+      "weight": 531.95
+    },
+    {
+      "node": "off_m3_h11",
+      "module": 3,
+      "hour": 11,
+      "weight": 476.25
+    },
+    {
+      "node": "off_m3_h13",
+      "module": 3,
+      "hour": 13,
+      "weight": 340.05
+    },
+    {
+      "node": "off_m3_h16",
+      "module": 3,
+      "hour": 16,
+      "weight": 315.0
+    }
+  ],
+  "ahs_n_shots": 100,
+  "ahs_best_objective": 3411.55,
+  "ahs_best_n_selected": 8,
+  "ahs_best_ratio": 0.7604034325197816,
+  "ahs_mean_objective": null,
+  "ahs_n_valid_shots": 100,
+  "ahs_n_atom_loss": 0,
+  "ahs_valid_rate": 1.0,
+  "ahs_runtime_s": 583.1220016274601,
+  "ahs_best_selected": [
+    {
+      "node": "off_m0_h11",
+      "module": 0,
+      "hour": 11,
+      "weight": 476.25
+    },
+    {
+      "node": "off_m0_h14",
+      "module": 0,
+      "hour": 14,
+      "weight": 290.0
+    },
+    {
+      "node": "off_m0_h16",
+      "module": 0,
+      "hour": 16,
+      "weight": 315.0
+    },
+    {
+      "node": "off_m1_h8",
+      "module": 1,
+      "hour": 8,
+      "weight": 599.5
+    },
+    {
+      "node": "off_m2_h11",
+      "module": 2,
+      "hour": 11,
+      "weight": 476.25
+    },
+    {
+      "node": "off_m2_h13",
+      "module": 2,
+      "hour": 13,
+      "weight": 340.05
+    },
+    {
+      "node": "off_m3_h16",
+      "module": 3,
+      "hour": 16,
+      "weight": 315.0
+    },
+    {
+      "node": "off_m3_h8",
+      "module": 3,
+      "hour": 8,
+      "weight": 599.5
+    }
+  ],
+  "ahs_layout": {
+    "broken_edges": [
+      [
+        "off_m0_h11",
+        "off_m0_h12"
+      ],
+      [
+        "off_m0_h11",
+        "off_m1_h12"
+      ],
+      [
+        "off_m0_h12",
+        "off_m1_h11"
+      ],
+      [
+        "off_m1_h11",
+        "off_m1_h12"
+      ],
+      [
+        "off_m1_h11",
+        "off_m2_h12"
+      ],
+      [
+        "off_m1_h12",
+        "off_m2_h11"
+      ],
+      [
+        "off_m2_h11",
+        "off_m2_h12"
+      ],
+      [
+        "off_m2_h11",
+        "off_m3_h12"
+      ],
+      [
+        "off_m2_h12",
+        "off_m3_h11"
+      ],
+      [
+        "off_m3_h11",
+        "off_m3_h12"
+      ]
+    ],
+    "broken_edge_count": 10,
+    "n_atoms": 40,
+    "fov_ok": true
+  },
+  "ahs_params": {
+    "omega_max": 8000000.0,
+    "det_start": -30000000.0,
+    "det_end": 30000000.0,
+    "delta_local_peak": -125000000.0,
+    "T": 4e-06,
+    "plateau": true,
+    "bond_dim": 16,
+    "n_steps": 2000,
+    "simulator": "mps_trotter_v1"
+  },
+  "simulation_backend": "mps_trotter_v1",
+  "simulation_notes": "Braket LocalSimulator ODE solver cannot handle N=40 (exponential scaling). Using custom MPS Trotter simulator with bond_dim=16, n_steps=2000. Snake-ordering on 4-wide grid limits 1D interaction distance to ≤7, making long-range diagonal gates tractable via block contraction.",
+  "gate": "PASSED",
+  "gate_threshold": 0.6,
+  "gate_note": "AHS best ratio >= 0.6 vs exact MWIS",
+  "recalibration_trials": null,
+  "recalibration_best": null,
+  "comparison": {
+    "exact_mwis": {
+      "objective": 4486.5,
+      "n_selected": 10
+    },
+    "ahs_best": {
+      "objective": 3411.55,
+      "n_selected": 8,
+      "ratio": 0.7604034325197816
+    },
+    "ahs_mean": null
+  },
+  "pipeline_version": "ahs-inner-kernel-wave2",
+  "timestamp": "2026-06-30T04:10:14.908207+00:00",
+  "total_runtime_s": 583.1319649852812
+}

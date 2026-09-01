@@ -1,0 +1,33 @@
+{
+  "pipeline": "move-wmis-geometric",
+  "feasible_days": [
+    1
+  ],
+  "flagged_days": [],
+  "per_day_results": [
+    {
+      "day": 1,
+      "date": "2026-04-01",
+      "dispatch_margin_gbp": 23621.99637896904,
+      "produced_kg": 2499.9999999999986,
+      "sold_kg": 4499.999999999998,
+      "terminal_tank_kg": 500.0,
+      "terminal_battery_mwh": 2.0000000000000004,
+      "delivery_deficit_kg": 1.8189894035458565e-12,
+      "local_h2_residual_kg": 0.0,
+      "lp_status": "optimal",
+      "pipeline_status": "ok"
+    }
+  ],
+  "cumulative_margin_gbp": 23621.99637896904,
+  "h2_balance_residual": 4.547473508864641e-13,
+  "h2_balance_status": "ok",
+  "cumulative_produced_kg": 2499.9999999999986,
+  "cumulative_sold_kg": 4499.999999999998,
+  "initial_day1_tank_kg": 2500.0,
+  "final_dayN_tank_kg": 500.0,
+  "dispatch_rate_pct": 100.0,
+  "total_days": 1,
+  "terminal_state_day30": null,
+  "runtime_total_s": 0.593
+}

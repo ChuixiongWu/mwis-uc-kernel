@@ -1,0 +1,937 @@
+{
+  "n_atoms": 12,
+  "n_mod": 2,
+  "t_window": 6,
+  "hour_offset": 10,
+  "day": "2026-04-09",
+  "n_edges": 26,
+  "mw_is_value": 208.18253395402465,
+  "mw_is_n_selected": 3,
+  "mw_is_selected": [
+    "x_0_10",
+    "x_0_12",
+    "x_0_14"
+  ],
+  "mw_is_bitstring": "rgrgrggggggg",
+  "mw_is_index": 2688,
+  "weights": {
+    "min": -52.099930627814096,
+    "max": 101.88175546435676,
+    "n_positive": 10
+  },
+  "detuning_pattern": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.4177895195415681
+  },
+  "schedule": {
+    "omega_max": 8000000.0,
+    "det_start": -30000000.0,
+    "det_end": 30000000.0,
+    "delta_local_peak": -125000000.0,
+    "T": 4e-06,
+    "shape": "plateau"
+  },
+  "time_points": {
+    "freeze": {
+      "t": 3.6e-06,
+      "t_T_ratio": 0.9,
+      "delta_global": 24000000.0,
+      "delta_local": -41666666.66666667,
+      "omega": 8000000.0,
+      "mw_is_ground_state": false,
+      "mw_is_in_bottom_10": true,
+      "mw_is_rank": 3,
+      "mw_is_energy": -40139456.64451001,
+      "ground_state_energy": -41865507.68393612,
+      "gap_to_mwis_mev": 1.1361074323699396e-06,
+      "degeneracy_count": 1,
+      "bottom_10_energies": [
+        -41865507.68393612,
+        -41171495.751010224,
+        -40809300.76018094,
+        -40139456.64451001,
+        -39477843.64153788,
+        -39337479.02323889,
+        -38657898.500158146,
+        -37993200.39452077,
+        -37940315.49353509,
+        -37818549.222048804
+      ],
+      "bottom_10_indices": [
+        2816,
+        800,
+        2312,
+        2688,
+        672,
+        2184,
+        2564,
+        548,
+        2060,
+        768
+      ],
+      "ground_state_bitstring": "rgrrgggggggg",
+      "ground_state_selected": [
+        "x_0_10",
+        "x_0_12",
+        "x_0_13"
+      ],
+      "ground_state_value": 214.75917445085673,
+      "ground_state_feasible_IS": false,
+      "ground_state_IS_violations": 1,
+      "n_states_searched": 4096,
+      "diagonalization_elapsed_s": 0.0006,
+      "gate": "PASSED (MARGINAL)",
+      "gate_note": "MWIS optimum rank=3, within bottom-10",
+      "full_H_eigh": {
+        "dim": 4096,
+        "omega_MHz": 8.0,
+        "elapsed_s": 4.38,
+        "ground_eigenvalue_MHz": -51.227,
+        "mw_is_g0_overlap": 0.039782,
+        "mw_is_best_overlap": 0.203297,
+        "mw_is_best_eigenstate_idx": 10,
+        "n_eigenstates_gt_1pct_mwis": 13
+      }
+    },
+    "peak_bias": {
+      "t": 2e-06,
+      "t_T_ratio": 0.5,
+      "delta_global": 0.0,
+      "delta_local": -125000000.0,
+      "omega": 8000000.0,
+      "mw_is_ground_state": false,
+      "mw_is_in_bottom_10": false,
+      "mw_is_rank": 28,
+      "mw_is_energy": 84606389.80023432,
+      "ground_state_energy": 0.0,
+      "gap_to_mwis_mev": 5.568893739665644e-05,
+      "degeneracy_count": 2,
+      "bottom_10_energies": [
+        0.0,
+        0.0,
+        9879810.29603841,
+        30261630.969980672,
+        30355871.42460497,
+        35600448.09146567,
+        35655769.91797476,
+        40141441.26601908,
+        40166408.812699795,
+        40643578.545719095
+      ],
+      "bottom_10_indices": [
+        0,
+        512,
+        8,
+        256,
+        768,
+        128,
+        640,
+        4,
+        516,
+        264
+      ],
+      "ground_state_bitstring": "gggggggggggg",
+      "ground_state_selected": [],
+      "ground_state_value": 0.0,
+      "ground_state_feasible_IS": true,
+      "ground_state_IS_violations": 0,
+      "n_states_searched": 4096,
+      "diagonalization_elapsed_s": 0.0005,
+      "gate": "FAILED",
+      "root_cause": "encoding_error",
+      "gate_note": "MWIS optimum rank=28 (>10); gap=8.46e+07 rad/s. Encoding does not make MWIS a low-energy state.",
+      "full_H_eigh": {
+        "dim": 4096,
+        "omega_MHz": 8.0,
+        "elapsed_s": 4.7,
+        "ground_eigenvalue_MHz": -7.535,
+        "mw_is_g0_overlap": 2.9e-05,
+        "mw_is_best_overlap": 0.77894,
+        "mw_is_best_eigenstate_idx": 30,
+        "n_eigenstates_gt_1pct_mwis": 3
+      }
+    }
+  },
+  "encoding_window_sweep": [
+    {
+      "t_T": 0.0,
+      "omega_MHz": 0.0,
+      "delta_global_MHz": -30.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 44,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 174.606
+    },
+    {
+      "t_T": 0.05,
+      "omega_MHz": 4.0,
+      "delta_global_MHz": -27.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 41,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 165.606
+    },
+    {
+      "t_T": 0.1,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": -24.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 40,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 156.606
+    },
+    {
+      "t_T": 0.15,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": -21.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 40,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 147.606
+    },
+    {
+      "t_T": 0.2,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": -18.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 37,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 138.606
+    },
+    {
+      "t_T": 0.25,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": -15.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 36,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 129.606
+    },
+    {
+      "t_T": 0.3,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": -12.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 33,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 120.606
+    },
+    {
+      "t_T": 0.35,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": -9.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 32,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 111.606
+    },
+    {
+      "t_T": 0.4,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": -6.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 31,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 102.606
+    },
+    {
+      "t_T": 0.45,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": -3.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 28,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 93.606
+    },
+    {
+      "t_T": 0.5,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": 0.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 28,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 84.606
+    },
+    {
+      "t_T": 0.55,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": 3.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 26,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 78.606
+    },
+    {
+      "t_T": 0.6,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": 6.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 25,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 72.606
+    },
+    {
+      "t_T": 0.65,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": 9.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 24,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 66.606
+    },
+    {
+      "t_T": 0.7,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": 12.0,
+      "delta_local_MHz": -125.0,
+      "mw_is_rank": 23,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 60.606
+    },
+    {
+      "t_T": 0.75,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": 15.0,
+      "delta_local_MHz": -104.2,
+      "mw_is_rank": 20,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 41.42
+    },
+    {
+      "t_T": 0.8,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": 18.0,
+      "delta_local_MHz": -83.3,
+      "mw_is_rank": 16,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 22.233
+    },
+    {
+      "t_T": 0.85,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": 21.0,
+      "delta_local_MHz": -62.5,
+      "mw_is_rank": 9,
+      "mw_is_in_bottom_10": true,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 8.822
+    },
+    {
+      "t_T": 0.9,
+      "omega_MHz": 8.0,
+      "delta_global_MHz": 24.0,
+      "delta_local_MHz": -41.7,
+      "mw_is_rank": 3,
+      "mw_is_in_bottom_10": true,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 1.726
+    },
+    {
+      "t_T": 0.95,
+      "omega_MHz": 4.0,
+      "delta_global_MHz": 27.0,
+      "delta_local_MHz": -20.8,
+      "mw_is_rank": 21,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 5.259
+    },
+    {
+      "t_T": 1.0,
+      "omega_MHz": 0.0,
+      "delta_global_MHz": 30.0,
+      "delta_local_MHz": -0.0,
+      "mw_is_rank": 50,
+      "mw_is_in_bottom_10": false,
+      "mw_is_ground_state": false,
+      "gap_to_ground_MHz": 29.849
+    }
+  ],
+  "layout": {
+    "fov_ok": true,
+    "x_min": 0.0,
+    "x_max": 25.0,
+    "y_min": 0.0,
+    "y_max": 24.0,
+    "min_spacing": 5.0,
+    "broken_edge_count": 4
+  },
+  "mw_is_ground_state": false,
+  "mw_is_in_bottom_10": true,
+  "mw_is_rank": 3,
+  "gap_to_mwis_mev": 1.1361074323699396e-06,
+  "degeneracy_count": 1,
+  "t_peak": 2e-06,
+  "gate": "PASSED (MARGINAL)",
+  "dual_source": "synthetic",
+  "recalibration": [
+    {
+      "label": "sweep_B_plateau",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": -70000000.0,
+        "det_end": 90000000.0,
+        "delta_local_peak": -80000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "mw_is_in_bottom_10": false,
+      "mw_is_rank": 57,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 3.0418276820577954e-05,
+      "gate": "FAILED",
+      "t_freeze_delta_global": 74000000.0,
+      "t_freeze_delta_local": -26666666.666666668
+    },
+    {
+      "label": "reduced_global_sweep",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": -50000000.0,
+        "det_end": 0.0,
+        "delta_local_peak": -80000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "mw_is_in_bottom_10": false,
+      "mw_is_rank": 49,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 2.459493951820079e-05,
+      "gate": "FAILED",
+      "t_freeze_delta_global": -5000000.0,
+      "t_freeze_delta_local": -26666666.666666668
+    },
+    {
+      "label": "hw_max_local",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": -70000000.0,
+        "det_end": 90000000.0,
+        "delta_local_peak": -125000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "mw_is_in_bottom_10": false,
+      "mw_is_rank": 32,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 2.0997004840362217e-05,
+      "gate": "FAILED",
+      "t_freeze_delta_global": 74000000.0,
+      "t_freeze_delta_local": -41666666.66666667
+    },
+    {
+      "label": "hw_max_local_reduced_sweep",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": -50000000.0,
+        "det_end": 0.0,
+        "delta_local_peak": -125000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "mw_is_in_bottom_10": false,
+      "mw_is_rank": 43,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 3.084416994341436e-05,
+      "gate": "FAILED",
+      "t_freeze_delta_global": -5000000.0,
+      "t_freeze_delta_local": -41666666.66666667
+    },
+    {
+      "label": "neg_global_strong_local",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": -90000000.0,
+        "det_end": -70000000.0,
+        "delta_local_peak": -125000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "mw_is_in_bottom_10": false,
+      "mw_is_rank": 68,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 0.0001631447732803144,
+      "gate": "FAILED",
+      "t_freeze_delta_global": -72000000.0,
+      "t_freeze_delta_local": -41666666.66666667
+    },
+    {
+      "label": "zero_global_strong_local",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": 0.0,
+        "det_end": 0.0,
+        "delta_local_peak": -125000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "mw_is_in_bottom_10": false,
+      "mw_is_rank": 35,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 2.0970990589914364e-05,
+      "gate": "FAILED",
+      "t_freeze_delta_global": 0.0,
+      "t_freeze_delta_local": -41666666.66666667
+    },
+    {
+      "label": "narrow_zero_cross",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": -30000000.0,
+        "det_end": 30000000.0,
+        "delta_local_peak": -125000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "mw_is_in_bottom_10": true,
+      "mw_is_rank": 3,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 1.1361074323699396e-06,
+      "gate": "PASSED (MARGINAL)",
+      "t_freeze_delta_global": 24000000.0,
+      "t_freeze_delta_local": -41666666.66666667
+    },
+    {
+      "label": "very_strong_local",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": 0.0,
+        "det_end": 0.0,
+        "delta_local_peak": -200000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "mw_is_in_bottom_10": false,
+      "mw_is_rank": 31,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 3.138637463193699e-05,
+      "gate": "FAILED",
+      "t_freeze_delta_global": 0.0,
+      "t_freeze_delta_local": -66666666.66666667
+    },
+    {
+      "label": "sweep_B_triangle",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": -70000000.0,
+        "det_end": 90000000.0,
+        "delta_local_peak": -80000000.0,
+        "T": 4e-06,
+        "plateau": false
+      },
+      "mw_is_in_bottom_10": false,
+      "mw_is_rank": 81,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 3.769426023315971e-05,
+      "gate": "FAILED",
+      "t_freeze_delta_global": 74000000.0,
+      "t_freeze_delta_local": -16000000.0
+    },
+    {
+      "label": "short_T_plateau",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": -30000000.0,
+        "det_end": 30000000.0,
+        "delta_local_peak": -125000000.0,
+        "T": 2e-06,
+        "plateau": true
+      },
+      "mw_is_in_bottom_10": true,
+      "mw_is_rank": 3,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 1.1361074323699396e-06,
+      "gate": "PASSED (MARGINAL)",
+      "t_freeze_delta_global": 24000000.0,
+      "t_freeze_delta_local": -41666666.66666667
+    },
+    {
+      "label": "long_T_plateau",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": -30000000.0,
+        "det_end": 30000000.0,
+        "delta_local_peak": -125000000.0,
+        "T": 6e-06,
+        "plateau": true
+      },
+      "mw_is_in_bottom_10": true,
+      "mw_is_rank": 3,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 1.1361074323699396e-06,
+      "gate": "PASSED (MARGINAL)",
+      "t_freeze_delta_global": 24000000.0,
+      "t_freeze_delta_local": -41666666.66666667
+    }
+  ],
+  "default_sweep_B": {
+    "time_points": {
+      "freeze": {
+        "t": 3.6e-06,
+        "t_T_ratio": 0.9,
+        "delta_global": 74000000.0,
+        "delta_local": -26666666.666666668,
+        "omega": 8000000.0,
+        "mw_is_ground_state": false,
+        "mw_is_in_bottom_10": false,
+        "mw_is_rank": 57,
+        "mw_is_energy": -199633709.004564,
+        "ground_state_energy": -245847206.8022032,
+        "gap_to_mwis_mev": 3.0418276820577954e-05,
+        "degeneracy_count": 1,
+        "bottom_10_energies": [
+          -245847206.8022032,
+          -245752760.1202424,
+          -245752760.1202424,
+          -245376702.54259577,
+          -245330467.72558728,
+          -245263720.23778427,
+          -245194964.92316803,
+          -244791208.1513636,
+          -244707539.67384064,
+          -241115081.9992775
+        ],
+        "bottom_10_indices": [
+          612,
+          2124,
+          801,
+          2313,
+          2628,
+          2817,
+          864,
+          2376,
+          2880,
+          549
+        ],
+        "ground_state_bitstring": "ggrggrrggrgg",
+        "ground_state_selected": [
+          "x_0_12",
+          "x_0_15",
+          "x_1_10",
+          "x_1_13"
+        ],
+        "ground_state_value": 150.48876504180436,
+        "ground_state_feasible_IS": false,
+        "ground_state_IS_violations": 1,
+        "n_states_searched": 4096,
+        "diagonalization_elapsed_s": 0.0007,
+        "gate": "FAILED",
+        "root_cause": "encoding_error",
+        "gate_note": "MWIS optimum rank=57 (>10); gap=4.62e+07 rad/s. Encoding does not make MWIS a low-energy state.",
+        "full_H_eigh": {
+          "dim": 4096,
+          "omega_MHz": 8.0,
+          "elapsed_s": 4.47,
+          "ground_eigenvalue_MHz": -248.298,
+          "mw_is_g0_overlap": 3e-06,
+          "mw_is_best_overlap": 0.259774,
+          "mw_is_best_eigenstate_idx": 64,
+          "n_eigenstates_gt_1pct_mwis": 11
+        }
+      },
+      "peak_bias": {
+        "t": 2e-06,
+        "t_T_ratio": 0.5,
+        "delta_global": 10000000.0,
+        "delta_local": -80000000.0,
+        "omega": 8000000.0,
+        "mw_is_ground_state": false,
+        "mw_is_in_bottom_10": false,
+        "mw_is_rank": 22,
+        "mw_is_energy": 26123632.72007238,
+        "ground_state_energy": -10000000.0,
+        "gap_to_mwis_mev": 2.3777006983015714e-05,
+        "degeneracy_count": 1,
+        "bottom_10_energies": [
+          -10000000.0,
+          -3676921.4105354175,
+          -538315.7245880698,
+          0.0,
+          2839608.6050471244,
+          5715489.956932923,
+          6192659.689952221,
+          9124910.603374474,
+          9316354.717103353,
+          9367443.820787631
+        ],
+        "bottom_10_indices": [
+          512,
+          8,
+          768,
+          0,
+          640,
+          516,
+          264,
+          514,
+          136,
+          256
+        ],
+        "ground_state_bitstring": "ggrggggggggg",
+        "ground_state_selected": [
+          "x_0_12"
+        ],
+        "ground_state_value": 101.88175546435676,
+        "ground_state_feasible_IS": true,
+        "ground_state_IS_violations": 0,
+        "n_states_searched": 4096,
+        "diagonalization_elapsed_s": 0.0006,
+        "gate": "FAILED",
+        "root_cause": "encoding_error",
+        "gate_note": "MWIS optimum rank=22 (>10); gap=3.61e+07 rad/s. Encoding does not make MWIS a low-energy state.",
+        "full_H_eigh": {
+          "dim": 4096,
+          "omega_MHz": 8.0,
+          "elapsed_s": 4.64,
+          "ground_eigenvalue_MHz": -17.559,
+          "mw_is_g0_overlap": 0.001,
+          "mw_is_best_overlap": 0.453587,
+          "mw_is_best_eigenstate_idx": 22,
+          "n_eigenstates_gt_1pct_mwis": 11
+        }
+      }
+    },
+    "encoding_window_sweep": [
+      {
+        "t_T": 0.0,
+        "omega_MHz": 0.0,
+        "delta_global_MHz": -70.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 64,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 266.124
+      },
+      {
+        "t_T": 0.05,
+        "omega_MHz": 4.0,
+        "delta_global_MHz": -62.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 63,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 242.124
+      },
+      {
+        "t_T": 0.1,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": -54.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 56,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 218.124
+      },
+      {
+        "t_T": 0.15,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": -46.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 52,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 194.124
+      },
+      {
+        "t_T": 0.2,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": -38.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 50,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 170.124
+      },
+      {
+        "t_T": 0.25,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": -30.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 45,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 146.124
+      },
+      {
+        "t_T": 0.3,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": -22.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 43,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 122.124
+      },
+      {
+        "t_T": 0.35,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": -14.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 41,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 98.124
+      },
+      {
+        "t_T": 0.4,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": -6.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 33,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 74.124
+      },
+      {
+        "t_T": 0.45,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": 2.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 28,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 52.124
+      },
+      {
+        "t_T": 0.5,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": 10.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 22,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 36.124
+      },
+      {
+        "t_T": 0.55,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": 18.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 16,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 20.124
+      },
+      {
+        "t_T": 0.6,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": 26.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 8,
+        "mw_is_in_bottom_10": true,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 10.662
+      },
+      {
+        "t_T": 0.65,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": 34.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 2,
+        "mw_is_in_bottom_10": true,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 3.363
+      },
+      {
+        "t_T": 0.7,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": 42.0,
+        "delta_local_MHz": -80.0,
+        "mw_is_rank": 1,
+        "mw_is_in_bottom_10": true,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 3.363
+      },
+      {
+        "t_T": 0.75,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": 50.0,
+        "delta_local_MHz": -66.7,
+        "mw_is_rank": 2,
+        "mw_is_in_bottom_10": true,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 2.794
+      },
+      {
+        "t_T": 0.8,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": 58.0,
+        "delta_local_MHz": -53.3,
+        "mw_is_rank": 12,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 5.654
+      },
+      {
+        "t_T": 0.85,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": 66.0,
+        "delta_local_MHz": -40.0,
+        "mw_is_rank": 27,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 25.364
+      },
+      {
+        "t_T": 0.9,
+        "omega_MHz": 8.0,
+        "delta_global_MHz": 74.0,
+        "delta_local_MHz": -26.7,
+        "mw_is_rank": 57,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 46.213
+      },
+      {
+        "t_T": 0.95,
+        "omega_MHz": 4.0,
+        "delta_global_MHz": 82.0,
+        "delta_local_MHz": -13.3,
+        "mw_is_rank": 93,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 68.031
+      },
+      {
+        "t_T": 1.0,
+        "omega_MHz": 0.0,
+        "delta_global_MHz": 90.0,
+        "delta_local_MHz": -0.0,
+        "mw_is_rank": 158,
+        "mw_is_in_bottom_10": false,
+        "mw_is_ground_state": false,
+        "gap_to_ground_MHz": 90.951
+      }
+    ],
+    "gate": "FAILED",
+    "mw_is_rank": 57,
+    "mw_is_in_bottom_10": false,
+    "gap_to_mwis_mev": 3.0418276820577954e-05
+  },
+  "recommended_params": {
+    "omega_max": 8000000.0,
+    "delta_global_start": -30000000.0,
+    "delta_global_end": 30000000.0,
+    "delta_local_peak": -125000000.0,
+    "T": 4e-06,
+    "plateau": true,
+    "label": "narrow_zero_cross"
+  }
+}

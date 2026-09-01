@@ -1,0 +1,20 @@
+[
+  "timestamp",
+  "runtime_s",
+  "sa_warm.runtime_s",
+  "sa_cold.runtime_s",
+  "sa_warm.best_energy",
+  "sa_cold.best_energy",
+  "sa_comparison.warm_final_energy",
+  "sa_comparison.cold_final_energy",
+  "convergence_histories",
+  "runtime_total_s",
+  "h2_balance_residual",
+  "per_day_results[*].dispatch_margin_gbp",
+  "per_day_results[*].produced_kg",
+  "per_day_results[*].sold_kg",
+  "per_day_results[*].terminal_tank_kg",
+  "per_day_results[*].terminal_battery_mwh",
+  "per_day_results[*].delivery_deficit_kg",
+  "per_day_results[*].local_h2_residual_kg"
+]

@@ -1,0 +1,26 @@
+{
+  "name": "stable_el_pressure",
+  "n_variables": 192,
+  "startup_multiplier": 1.0,
+  "min_up_multiplier": 2.0,
+  "h2_pressure": 900.0,
+  "fc_price_weight_scale": 0.0,
+  "date": "2026-04-12",
+  "proxy_name": "stable_el_pressure",
+  "price_file": "april_quantum_handoff/prices/prices_n2ex_2026-04-12.csv",
+  "delivery_min_kg": 3000.0,
+  "delivery_max_kg": 6000.0,
+  "initial_soc_mwh": 2.0000000000000004,
+  "initial_h2_kg": 500.0,
+  "u_prev_raw": {
+    "u_EL_0": 1,
+    "u_EL_1": 1,
+    "u_EL_2": 1,
+    "u_EL_3": 1,
+    "u_EL_4": 1,
+    "u_EL_5": 1,
+    "u_FC_0": 0,
+    "u_FC_1": 0
+  },
+  "warning": "Use this daily BQM/Q only for the matching date and rolling state."
+}

@@ -1,0 +1,969 @@
+{
+  "metadata": {
+    "task": "T2 N=12 AHS param tuning sim sweep",
+    "date": "2026-06-30",
+    "instance": {
+      "N": 12,
+      "n_modules": 2,
+      "t_window": 6,
+      "hour_offset": 10,
+      "day": "2026-04-09",
+      "n_edges": 26,
+      "mwis_value": 208.18253395402465,
+      "mwis_n_selected": 3,
+      "mwis_selected": [
+        "x_0_10",
+        "x_0_12",
+        "x_0_14"
+      ],
+      "mwis_bitstring": "rgrgrggggggg",
+      "weights_min": -52.099930627814096,
+      "weights_max": 101.88175546435676,
+      "weights_n_positive": 10
+    }
+  },
+  "candidates": [
+    {
+      "key": "baseline_narrow_zero_cross",
+      "label": "baseline (narrow_zero_cross)",
+      "note": "Current best \u2014 MWIS rank 3, gap \u2248 1.14 neV (1.136e-6 meV). NOTE: analysis docs say '1.14 meV' but raw ground_truth.json has gap_to_mwis_mev=1.136e-06 \u2014 a 10^6 unit error in the docs.",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": -30000000.0,
+        "det_end": 30000000.0,
+        "delta_local_peak": -125000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "t_eval_s": 3.6e-06,
+      "t_T_eval": 0.9,
+      "delta_global_at_eval": 24000000.0,
+      "delta_local_at_eval": -41666666.66666667,
+      "omega_at_eval": 8000000.0,
+      "gate": "PASSED (MARGINAL)",
+      "gate_note": "MWIS optimum rank=3, within bottom-10",
+      "mw_is_rank": 3,
+      "mw_is_in_bottom_10": true,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 1.1361074323699396e-06,
+      "gap_to_mwis_neV": 1.1361,
+      "ground_state_IS_violations": 1,
+      "ground_state_feasible_IS": false,
+      "ground_state_bitstring": "rgrrgggggggg",
+      "ground_state_value": 214.75917445085673,
+      "degeneracy_count": 1,
+      "top_10_states": [
+        {
+          "rank": 1,
+          "index": 2816,
+          "energy": -41865507.68393612,
+          "bitstring": "rgrrgggggggg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_0_13"
+          ],
+          "value": 214.75917445085673,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 2,
+          "index": 800,
+          "energy": -41171495.751010224,
+          "bitstring": "ggrrggrggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_13",
+            "x_1_10"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 3,
+          "index": 2312,
+          "energy": -40809300.76018094,
+          "bitstring": "rggrggggrggg",
+          "selected": [
+            "x_0_10",
+            "x_0_13",
+            "x_1_12"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 4,
+          "index": 2688,
+          "energy": -40139456.64451001,
+          "bitstring": "rgrgrggggggg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_0_14"
+          ],
+          "value": 208.18253395402465,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 5,
+          "index": 672,
+          "energy": -39477843.64153788,
+          "bitstring": "ggrgrgrggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_14",
+            "x_1_10"
+          ],
+          "value": 196.01205517278638,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 6,
+          "index": 2184,
+          "energy": -39337479.02323889,
+          "bitstring": "rgggrgggrggg",
+          "selected": [
+            "x_0_10",
+            "x_0_14",
+            "x_1_12"
+          ],
+          "value": 196.0120551727864,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 7,
+          "index": 2564,
+          "energy": -38657898.500158146,
+          "bitstring": "rgrggggggrgg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_1_13"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 8,
+          "index": 548,
+          "energy": -37993200.39452077,
+          "bitstring": "ggrgggrggrgg",
+          "selected": [
+            "x_0_12",
+            "x_1_10",
+            "x_1_13"
+          ],
+          "value": 190.4182168883802,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 9,
+          "index": 2060,
+          "energy": -37940315.49353509,
+          "bitstring": "rgggggggrrgg",
+          "selected": [
+            "x_0_10",
+            "x_1_12",
+            "x_1_13"
+          ],
+          "value": 190.4182168883802,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 10,
+          "index": 768,
+          "energy": -37818549.222048804,
+          "bitstring": "ggrrgggggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_13"
+          ],
+          "value": 166.48561524346007,
+          "IS_violations": 1,
+          "IS_feasible": false
+        }
+      ]
+    },
+    {
+      "key": "candidate_A_early_freeze",
+      "label": "Candidate A: early freeze (t_T=0.85)",
+      "note": "Same params as baseline, evaluate at t_T=0.85 instead of 0.9. Hypothesis: old pipeline had rank-1 at t_T=0.7 but freeze was too late.",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": -30000000.0,
+        "det_end": 30000000.0,
+        "delta_local_peak": -125000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "t_eval_s": 3.3999999999999996e-06,
+      "t_T_eval": 0.85,
+      "delta_global_at_eval": 21000000.0,
+      "delta_local_at_eval": -62500000.00000003,
+      "omega_at_eval": 8000000.0,
+      "gate": "PASSED (MARGINAL)",
+      "gate_note": "MWIS optimum rank=9, within bottom-10",
+      "mw_is_rank": 9,
+      "mw_is_in_bottom_10": true,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 5.8067123327741696e-06,
+      "gap_to_mwis_neV": 5.8067,
+      "ground_state_IS_violations": 1,
+      "ground_state_feasible_IS": false,
+      "ground_state_bitstring": "ggrrgggggggg",
+      "ground_state_value": 166.48561524346007,
+      "degeneracy_count": 1,
+      "top_10_states": [
+        {
+          "rank": 1,
+          "index": 768,
+          "energy": -26774944.060385358,
+          "bitstring": "ggrrgggggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_13"
+          ],
+          "value": 166.48561524346007,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 2,
+          "index": 640,
+          "energy": -24144454.12775806,
+          "bitstring": "ggrgrggggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_14"
+          ],
+          "value": 159.908974746628,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 3,
+          "index": 516,
+          "energy": -21904311.82030974,
+          "bitstring": "ggrggggggrgg",
+          "selected": [
+            "x_0_12",
+            "x_1_13"
+          ],
+          "value": 154.3151364622218,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 4,
+          "index": 264,
+          "energy": -21427142.08729044,
+          "bitstring": "gggrggggrggg",
+          "selected": [
+            "x_0_13",
+            "x_1_12"
+          ],
+          "value": 154.3151364622218,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 5,
+          "index": 512,
+          "energy": -21000000.0,
+          "bitstring": "ggrggggggggg",
+          "selected": [
+            "x_0_12"
+          ],
+          "value": 101.88175546435676,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 6,
+          "index": 2816,
+          "energy": -20568848.926330853,
+          "bitstring": "rgrrgggggggg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_0_13"
+          ],
+          "value": 214.75917445085673,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 7,
+          "index": 514,
+          "energy": -19242325.570876088,
+          "bitstring": "ggrgggggggrg",
+          "selected": [
+            "x_0_12",
+            "x_1_14"
+          ],
+          "value": 147.73849596538972,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 8,
+          "index": 136,
+          "energy": -19050881.457147203,
+          "bitstring": "ggggrgggrggg",
+          "selected": [
+            "x_0_14",
+            "x_1_12"
+          ],
+          "value": 147.73849596538972,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 9,
+          "index": 800,
+          "energy": -18228201.944065228,
+          "bitstring": "ggrrggrggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_13",
+            "x_1_10"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 10,
+          "index": 2688,
+          "energy": -17952995.033323906,
+          "bitstring": "rgrgrggggggg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_0_14"
+          ],
+          "value": 208.18253395402465,
+          "IS_violations": 0,
+          "IS_feasible": true
+        }
+      ]
+    },
+    {
+      "key": "candidate_B_wide_sweep",
+      "label": "Candidate B: wider sweep \u00b140 MHz",
+      "note": "Wider symmetric global sweep (\u00b140 MHz vs \u00b130 MHz). Hypothesis: wider sweep extends encoding window for larger weight ranges.",
+      "params": {
+        "omega_max": 8000000.0,
+        "det_start": -40000000.0,
+        "det_end": 40000000.0,
+        "delta_local_peak": -125000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "t_eval_s": 3.6e-06,
+      "t_T_eval": 0.9,
+      "delta_global_at_eval": 32000000.0,
+      "delta_local_at_eval": -41666666.66666667,
+      "omega_at_eval": 8000000.0,
+      "gate": "PASSED (MARGINAL)",
+      "gate_note": "MWIS optimum rank=3, within bottom-10",
+      "mw_is_rank": 3,
+      "mw_is_in_bottom_10": true,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 1.1361074323699396e-06,
+      "gap_to_mwis_neV": 1.1361,
+      "ground_state_IS_violations": 1,
+      "ground_state_feasible_IS": false,
+      "ground_state_bitstring": "rgrrgggggggg",
+      "ground_state_value": 214.75917445085673,
+      "degeneracy_count": 1,
+      "top_10_states": [
+        {
+          "rank": 1,
+          "index": 2816,
+          "energy": -65865507.68393611,
+          "bitstring": "rgrrgggggggg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_0_13"
+          ],
+          "value": 214.75917445085673,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 2,
+          "index": 800,
+          "energy": -65171495.75101024,
+          "bitstring": "ggrrggrggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_13",
+            "x_1_10"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 3,
+          "index": 2312,
+          "energy": -64809300.76018096,
+          "bitstring": "rggrggggrggg",
+          "selected": [
+            "x_0_10",
+            "x_0_13",
+            "x_1_12"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 4,
+          "index": 2688,
+          "energy": -64139456.64451,
+          "bitstring": "rgrgrggggggg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_0_14"
+          ],
+          "value": 208.18253395402465,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 5,
+          "index": 672,
+          "energy": -63477843.64153789,
+          "bitstring": "ggrgrgrggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_14",
+            "x_1_10"
+          ],
+          "value": 196.01205517278638,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 6,
+          "index": 2184,
+          "energy": -63337479.02323889,
+          "bitstring": "rgggrgggrggg",
+          "selected": [
+            "x_0_10",
+            "x_0_14",
+            "x_1_12"
+          ],
+          "value": 196.0120551727864,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 7,
+          "index": 2564,
+          "energy": -62657898.50015815,
+          "bitstring": "rgrggggggrgg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_1_13"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 8,
+          "index": 548,
+          "energy": -61993200.394520774,
+          "bitstring": "ggrgggrggrgg",
+          "selected": [
+            "x_0_12",
+            "x_1_10",
+            "x_1_13"
+          ],
+          "value": 190.4182168883802,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 9,
+          "index": 2060,
+          "energy": -61940315.493535094,
+          "bitstring": "rgggggggrrgg",
+          "selected": [
+            "x_0_10",
+            "x_1_12",
+            "x_1_13"
+          ],
+          "value": 190.4182168883802,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 10,
+          "index": 2562,
+          "energy": -60890431.69488607,
+          "bitstring": "rgrgggggggrg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_1_14"
+          ],
+          "value": 196.01205517278638,
+          "IS_violations": 0,
+          "IS_feasible": true
+        }
+      ]
+    },
+    {
+      "key": "candidate_C1_omega_7MHz",
+      "label": "Candidate C1: \u03c9=7 MHz",
+      "note": "Reduced Rabi frequency. NOTE: Ising energies do NOT depend on \u03c9_max \u2014 rank and gap will be identical to baseline. Only full-H (\u03c3_x term) differs.",
+      "params": {
+        "omega_max": 7000000.0,
+        "det_start": -30000000.0,
+        "det_end": 30000000.0,
+        "delta_local_peak": -125000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "t_eval_s": 3.6e-06,
+      "t_T_eval": 0.9,
+      "delta_global_at_eval": 24000000.0,
+      "delta_local_at_eval": -41666666.66666667,
+      "omega_at_eval": 7000000.0,
+      "gate": "PASSED (MARGINAL)",
+      "gate_note": "MWIS optimum rank=3, within bottom-10",
+      "mw_is_rank": 3,
+      "mw_is_in_bottom_10": true,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 1.1361074323699396e-06,
+      "gap_to_mwis_neV": 1.1361,
+      "ground_state_IS_violations": 1,
+      "ground_state_feasible_IS": false,
+      "ground_state_bitstring": "rgrrgggggggg",
+      "ground_state_value": 214.75917445085673,
+      "degeneracy_count": 1,
+      "top_10_states": [
+        {
+          "rank": 1,
+          "index": 2816,
+          "energy": -41865507.68393612,
+          "bitstring": "rgrrgggggggg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_0_13"
+          ],
+          "value": 214.75917445085673,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 2,
+          "index": 800,
+          "energy": -41171495.751010224,
+          "bitstring": "ggrrggrggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_13",
+            "x_1_10"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 3,
+          "index": 2312,
+          "energy": -40809300.76018094,
+          "bitstring": "rggrggggrggg",
+          "selected": [
+            "x_0_10",
+            "x_0_13",
+            "x_1_12"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 4,
+          "index": 2688,
+          "energy": -40139456.64451001,
+          "bitstring": "rgrgrggggggg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_0_14"
+          ],
+          "value": 208.18253395402465,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 5,
+          "index": 672,
+          "energy": -39477843.64153788,
+          "bitstring": "ggrgrgrggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_14",
+            "x_1_10"
+          ],
+          "value": 196.01205517278638,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 6,
+          "index": 2184,
+          "energy": -39337479.02323889,
+          "bitstring": "rgggrgggrggg",
+          "selected": [
+            "x_0_10",
+            "x_0_14",
+            "x_1_12"
+          ],
+          "value": 196.0120551727864,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 7,
+          "index": 2564,
+          "energy": -38657898.500158146,
+          "bitstring": "rgrggggggrgg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_1_13"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 8,
+          "index": 548,
+          "energy": -37993200.39452077,
+          "bitstring": "ggrgggrggrgg",
+          "selected": [
+            "x_0_12",
+            "x_1_10",
+            "x_1_13"
+          ],
+          "value": 190.4182168883802,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 9,
+          "index": 2060,
+          "energy": -37940315.49353509,
+          "bitstring": "rgggggggrrgg",
+          "selected": [
+            "x_0_10",
+            "x_1_12",
+            "x_1_13"
+          ],
+          "value": 190.4182168883802,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 10,
+          "index": 768,
+          "energy": -37818549.222048804,
+          "bitstring": "ggrrgggggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_13"
+          ],
+          "value": 166.48561524346007,
+          "IS_violations": 1,
+          "IS_feasible": false
+        }
+      ]
+    },
+    {
+      "key": "candidate_C2_omega_9MHz",
+      "label": "Candidate C2: \u03c9=9 MHz",
+      "note": "Increased Rabi frequency. NOTE: Ising energies do NOT depend on \u03c9_max \u2014 rank and gap will be identical to baseline. Only full-H (\u03c3_x term) differs.",
+      "params": {
+        "omega_max": 9000000.0,
+        "det_start": -30000000.0,
+        "det_end": 30000000.0,
+        "delta_local_peak": -125000000.0,
+        "T": 4e-06,
+        "plateau": true
+      },
+      "t_eval_s": 3.6e-06,
+      "t_T_eval": 0.9,
+      "delta_global_at_eval": 24000000.0,
+      "delta_local_at_eval": -41666666.66666667,
+      "omega_at_eval": 9000000.0,
+      "gate": "PASSED (MARGINAL)",
+      "gate_note": "MWIS optimum rank=3, within bottom-10",
+      "mw_is_rank": 3,
+      "mw_is_in_bottom_10": true,
+      "mw_is_ground_state": false,
+      "gap_to_mwis_mev": 1.1361074323699396e-06,
+      "gap_to_mwis_neV": 1.1361,
+      "ground_state_IS_violations": 1,
+      "ground_state_feasible_IS": false,
+      "ground_state_bitstring": "rgrrgggggggg",
+      "ground_state_value": 214.75917445085673,
+      "degeneracy_count": 1,
+      "top_10_states": [
+        {
+          "rank": 1,
+          "index": 2816,
+          "energy": -41865507.68393612,
+          "bitstring": "rgrrgggggggg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_0_13"
+          ],
+          "value": 214.75917445085673,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 2,
+          "index": 800,
+          "energy": -41171495.751010224,
+          "bitstring": "ggrrggrggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_13",
+            "x_1_10"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 3,
+          "index": 2312,
+          "energy": -40809300.76018094,
+          "bitstring": "rggrggggrggg",
+          "selected": [
+            "x_0_10",
+            "x_0_13",
+            "x_1_12"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 4,
+          "index": 2688,
+          "energy": -40139456.64451001,
+          "bitstring": "rgrgrggggggg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_0_14"
+          ],
+          "value": 208.18253395402465,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 5,
+          "index": 672,
+          "energy": -39477843.64153788,
+          "bitstring": "ggrgrgrggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_14",
+            "x_1_10"
+          ],
+          "value": 196.01205517278638,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 6,
+          "index": 2184,
+          "energy": -39337479.02323889,
+          "bitstring": "rgggrgggrggg",
+          "selected": [
+            "x_0_10",
+            "x_0_14",
+            "x_1_12"
+          ],
+          "value": 196.0120551727864,
+          "IS_violations": 0,
+          "IS_feasible": true
+        },
+        {
+          "rank": 7,
+          "index": 2564,
+          "energy": -38657898.500158146,
+          "bitstring": "rgrggggggrgg",
+          "selected": [
+            "x_0_10",
+            "x_0_12",
+            "x_1_13"
+          ],
+          "value": 202.58869566961846,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 8,
+          "index": 548,
+          "energy": -37993200.39452077,
+          "bitstring": "ggrgggrggrgg",
+          "selected": [
+            "x_0_12",
+            "x_1_10",
+            "x_1_13"
+          ],
+          "value": 190.4182168883802,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 9,
+          "index": 2060,
+          "energy": -37940315.49353509,
+          "bitstring": "rgggggggrrgg",
+          "selected": [
+            "x_0_10",
+            "x_1_12",
+            "x_1_13"
+          ],
+          "value": 190.4182168883802,
+          "IS_violations": 1,
+          "IS_feasible": false
+        },
+        {
+          "rank": 10,
+          "index": 768,
+          "energy": -37818549.222048804,
+          "bitstring": "ggrrgggggggg",
+          "selected": [
+            "x_0_12",
+            "x_0_13"
+          ],
+          "value": 166.48561524346007,
+          "IS_violations": 1,
+          "IS_feasible": false
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "baseline_key": "baseline_narrow_zero_cross",
+    "baseline_rank": 3,
+    "baseline_gap_meV": 1.1361074323699396e-06,
+    "baseline_gap_neV": 1.14,
+    "unit_note": "Gap is ~1.14 neV (1.14e-6 meV), NOT 1.14 meV as reported in ahs_param_analysis.md. The analysis docs misread scientific notation (1.136e-06 \u2192 '1.14') and omitted the exponent. Confirmed by raw ahs_kernel_ground_truth.json:gap_to_mwis_mev=1.136e-06.",
+    "table": [
+      {
+        "candidate": "baseline_narrow_zero_cross",
+        "label": "baseline (narrow_zero_cross)",
+        "t_T": 0.9,
+        "det_start_MHz": -30.0,
+        "det_end_MHz": 30.0,
+        "omega_max_MHz": 8.0,
+        "rank": 3,
+        "rank_vs_baseline": 0,
+        "gap_meV": 1.1361074323699396e-06,
+        "gap_neV": 1.14,
+        "IS_violations": 1,
+        "gate": "PASSED (MARGINAL)",
+        "icon": "\u2713"
+      },
+      {
+        "candidate": "candidate_A_early_freeze",
+        "label": "Candidate A: early freeze (t_T=0.85)",
+        "t_T": 0.85,
+        "det_start_MHz": -30.0,
+        "det_end_MHz": 30.0,
+        "omega_max_MHz": 8.0,
+        "rank": 9,
+        "rank_vs_baseline": 6,
+        "gap_meV": 5.8067123327741696e-06,
+        "gap_neV": 5.81,
+        "IS_violations": 1,
+        "gate": "PASSED (MARGINAL)",
+        "icon": "\u2713"
+      },
+      {
+        "candidate": "candidate_B_wide_sweep",
+        "label": "Candidate B: wider sweep \u00b140 MHz",
+        "t_T": 0.9,
+        "det_start_MHz": -40.0,
+        "det_end_MHz": 40.0,
+        "omega_max_MHz": 8.0,
+        "rank": 3,
+        "rank_vs_baseline": 0,
+        "gap_meV": 1.1361074323699396e-06,
+        "gap_neV": 1.14,
+        "IS_violations": 1,
+        "gate": "PASSED (MARGINAL)",
+        "icon": "\u2713"
+      },
+      {
+        "candidate": "candidate_C1_omega_7MHz",
+        "label": "Candidate C1: \u03c9=7 MHz",
+        "t_T": 0.9,
+        "det_start_MHz": -30.0,
+        "det_end_MHz": 30.0,
+        "omega_max_MHz": 7.0,
+        "rank": 3,
+        "rank_vs_baseline": 0,
+        "gap_meV": 1.1361074323699396e-06,
+        "gap_neV": 1.14,
+        "IS_violations": 1,
+        "gate": "PASSED (MARGINAL)",
+        "icon": "\u2713"
+      },
+      {
+        "candidate": "candidate_C2_omega_9MHz",
+        "label": "Candidate C2: \u03c9=9 MHz",
+        "t_T": 0.9,
+        "det_start_MHz": -30.0,
+        "det_end_MHz": 30.0,
+        "omega_max_MHz": 9.0,
+        "rank": 3,
+        "rank_vs_baseline": 0,
+        "gap_meV": 1.1361074323699396e-06,
+        "gap_neV": 1.14,
+        "IS_violations": 1,
+        "gate": "PASSED (MARGINAL)",
+        "icon": "\u2713"
+      }
+    ],
+    "summary": "Baseline (narrow_zero_cross): rank=3, gap\u22481.14 neV (1.14e-6 meV), PASSED (MARGINAL). 0 candidate(s) achieve rank \u2264 2."
+  },
+  "t11_decision": {
+    "recommendation": "SKIP",
+    "rationale": "SKIP: All candidates have rank \u2265 3. No improvement over baseline (rank=3, gap\u22481.14 neV). Parameter space exhaustively searched at N=12; no improvement found. Stay with narrow_zero_cross for N=50 rolling. T11 hardware validation is NOT warranted.",
+    "candidates_rank_leq_2": [],
+    "n_candidates_tested": 5,
+    "decision_rule": "If ANY candidate achieves rank \u2264 2 \u2192 T11 HW validation warranted. If ALL candidates rank \u2265 3 \u2192 SKIP T11.",
+    "omega_sensitivity_note": "Candidates C1 (\u03c9=7 MHz) and C2 (\u03c9=9 MHz) produce identical Ising ranks to baseline because the Ising Hamiltonian does not depend on \u03c9_max. The \u03c3_x mixing term (full-H diagonalization) would differ but was not required by this task. At N=12, \u03c9_max sensitivity is effectively zero for the Ising encoding at freeze."
+  }
+}

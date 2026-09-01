@@ -1,0 +1,12 @@
+parameter,value,unit,note
+capacity_mwh,20.0,MWh,Li-ion BESS
+max_power_mw,10.0,MW,2 h C-rate
+n_levels,4,-,
+level_0_power_mw,0.0,MW,
+level_1_power_mw,3.0,MW,
+level_2_power_mw,6.0,MW,
+level_3_power_mw,10.0,MW,
+eta_charge,0.95,-,
+eta_discharge,0.95,-,
+soc_min_mwh,2.0,MWh,10% reserve
+soc_max_mwh,20.0,MWh,

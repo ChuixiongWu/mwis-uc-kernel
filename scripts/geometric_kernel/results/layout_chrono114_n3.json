@@ -1,0 +1,60 @@
+{
+  "timestamp": "2026-07-04T15:53:52.244677+00:00",
+  "pipeline": "move-wmis-geometric",
+  "parameters": {
+    "s_um": 5.0,
+    "R_b_um": 8.0,
+    "fov_x_um": 75.0,
+    "fov_y_um": 76.0,
+    "min_spacing_um": 4.0,
+    "max_atoms": 64
+  },
+  "n_atoms": 3,
+  "n_edges": 3,
+  "coords": [
+    {
+      "move_id": "a",
+      "x_um": 0.0,
+      "y_um": 0.0,
+      "module": 0,
+      "hour": 0
+    },
+    {
+      "move_id": "b",
+      "x_um": 5.0,
+      "y_um": 0.0,
+      "module": 0,
+      "hour": 1
+    },
+    {
+      "move_id": "c",
+      "x_um": 0.0,
+      "y_um": 5.0,
+      "module": 1,
+      "hour": 0
+    }
+  ],
+  "edges": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "a",
+      "c"
+    ],
+    [
+      "b",
+      "c"
+    ]
+  ],
+  "unit_disk_edge_fraction": 1.0,
+  "n_missing_edges": 0,
+  "non_edge_separation": 1.0,
+  "n_spurious_edges": 0,
+  "fov_ok": true,
+  "min_spacing": 5.0,
+  "min_spacing_ok": true,
+  "atom_count_ok": true,
+  "all_ok": true
+}

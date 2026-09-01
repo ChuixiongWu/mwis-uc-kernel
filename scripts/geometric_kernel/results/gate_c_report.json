@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-06-29T13:40:00.000000+00:00",
+  "pipeline": "move-wmis-geometric",
+  "day": "2026-04-09",
+  "reference": "chrono_114",
+  "parameters": {
+    "top_k": 50,
+    "margin_threshold": 0.7,
+    "min_edge_fraction": 0.95,
+    "min_cardinality": 25,
+    "min_feasible_days": 1
+  },
+  "criteria": {
+    "A_geometry": {
+      "unit_disk_edge_fraction": 1.0,
+      "fov_ok": false,
+      "threshold_edge_fraction": 0.95,
+      "pass": false,
+      "note": "FOV check failed: 24h layout (120μm) exceeds FOV_x (75μm). Edge fraction 1.0 passes."
+    },
+    "B_cardinality": {
+      "n_geometric_moves": 50,
+      "threshold": 25,
+      "pass": true
+    },
+    "C_margin": {
+      "geometric_margin_gbp": 7192.92,
+      "combinatorial_hybrid_margin_gbp": null,
+      "ratio": null,
+      "threshold": 0.7,
+      "pass": null,
+      "status": "INCONCLUSIVE",
+      "note": "warmstart_harness LP timed out after 15 minutes. Hybrid margin could not be computed. Criterion C is INCONCLUSIVE — cannot verify geometric/combinatorial margin ratio ≥ 0.70."
+    },
+    "D_value": {
+      "geometric_margin_gbp": 7192.92,
+      "sa_cold_start_margin_gbp": 9897.9,
+      "pass": false,
+      "note": "Geometric MWIS margin (7192.92 GBP) is below SA cold-start margin (9897.90 GBP). Criterion D FAILS."
+    },
+    "feasibility_floor": {
+      "n_feasible_days": 1,
+      "min_required": 1,
+      "pass": true,
+      "note": "Geo LP status=optimal on applied MWIS moves."
+    }
+  },
+  "global_pass": false,
+  "exit_code": 1,
+  "verdict": "NO-GO",
+  "failing_criteria": ["A_geometry", "D_value"],
+  "inconclusive_criteria": ["C_margin"],
+  "_runtime_context": {
+    "geo_mwis_objective": 6972.9,
+    "geo_mwis_selected": 13,
+    "geo_mwis_status": "optimal",
+    "geo_lp_status": "optimal",
+    "ref_el_on_hours": 114,
+    "geometric_nodes": 50,
+    "geometric_edges": 137,
+    "lp_timeout": "warmstart_harness timed out after 900s; all other steps completed"
+  }
+}

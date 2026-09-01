@@ -1,0 +1,14 @@
+parameter,value,unit,note
+tank_capacity_kg,5000,kg,~ 4 h full-load EL storage at 20 MW
+tank_min_kg,500,kg,10% reserve
+h2_sell_price_gbp_per_kg,5.0,GBP/kg,UK LCHS subsidised proxy 2025
+daily_contract_kg_toy,1200,kg,~30% of nominal daily production
+daily_contract_kg_realistic,1800,kg,
+daily_contract_kg_q144,1200,kg,4/6 of realistic contract
+daily_contract_kg_q168,1200,kg,same 4 EL as q144; extra FC modules only
+daily_contract_kg_q192,1800,kg,full realistic contract
+n_sell_levels,4,-,
+sell_level_0_kg_per_h,0,kg/h,
+sell_level_1_kg_per_h,100,kg/h,
+sell_level_2_kg_per_h,250,kg/h,
+sell_level_3_kg_per_h,500,kg/h,

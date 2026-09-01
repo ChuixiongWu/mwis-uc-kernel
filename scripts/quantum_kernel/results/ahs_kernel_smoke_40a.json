@@ -1,0 +1,233 @@
+{
+  "n_atoms": 40,
+  "day": "2026-04-09",
+  "n_shots": 100,
+  "arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/961dd526-cff7-4af7-999e-3877685c905f",
+  "estimated_cost_usd": 1.3,
+  "task_status": "COMPLETED",
+  "mwis_exact_objective": 5933.700000000001,
+  "mwis_exact_n_selected": 11,
+  "ahs_raw_best_ratio": 1.0227682558942985,
+  "ahs_raw_n_selected": 11,
+  "ahs_post_best_ratio": 0.8272747189780406,
+  "ahs_post_n_selected": 9,
+  "ahs_post_best_objective": 4908.8,
+  "ahs_n_valid_shots": 84,
+  "ahs_n_atom_loss": 16,
+  "ahs_valid_rate": 0.84,
+  "ahs_raw_selected": [
+    {
+      "node": "off_m0_h18",
+      "module": 0,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m0_h5",
+      "module": 0,
+      "hour": 5,
+      "weight": 527.05
+    },
+    {
+      "node": "off_m0_h7",
+      "module": 0,
+      "hour": 7,
+      "weight": 580.0
+    },
+    {
+      "node": "off_m0_h8",
+      "module": 0,
+      "hour": 8,
+      "weight": 599.5
+    },
+    {
+      "node": "off_m2_h5",
+      "module": 2,
+      "hour": 5,
+      "weight": 527.05
+    },
+    {
+      "node": "off_m2_h9",
+      "module": 2,
+      "hour": 9,
+      "weight": 531.95
+    },
+    {
+      "node": "off_m3_h18",
+      "module": 3,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m3_h7",
+      "module": 3,
+      "hour": 7,
+      "weight": 580.0
+    },
+    {
+      "node": "off_m5_h5",
+      "module": 5,
+      "hour": 5,
+      "weight": 527.05
+    },
+    {
+      "node": "off_m5_h7",
+      "module": 5,
+      "hour": 7,
+      "weight": 580.0
+    },
+    {
+      "node": "off_m5_h8",
+      "module": 5,
+      "hour": 8,
+      "weight": 599.5
+    }
+  ],
+  "ahs_post_selected": [
+    {
+      "node": "off_m0_h18",
+      "module": 0,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m0_h5",
+      "module": 0,
+      "hour": 5,
+      "weight": 527.05
+    },
+    {
+      "node": "off_m0_h8",
+      "module": 0,
+      "hour": 8,
+      "weight": 599.5
+    },
+    {
+      "node": "off_m2_h5",
+      "module": 2,
+      "hour": 5,
+      "weight": 527.05
+    },
+    {
+      "node": "off_m2_h9",
+      "module": 2,
+      "hour": 9,
+      "weight": 531.95
+    },
+    {
+      "node": "off_m3_h18",
+      "module": 3,
+      "hour": 18,
+      "weight": 508.35
+    },
+    {
+      "node": "off_m3_h7",
+      "module": 3,
+      "hour": 7,
+      "weight": 580.0
+    },
+    {
+      "node": "off_m5_h5",
+      "module": 5,
+      "hour": 5,
+      "weight": 527.05
+    },
+    {
+      "node": "off_m5_h8",
+      "module": 5,
+      "hour": 8,
+      "weight": 599.5
+    }
+  ],
+  "ahs_params": {
+    "omega_max": 8000000.0,
+    "det_start": -30000000.0,
+    "det_end": 30000000.0,
+    "delta_local_peak": -125000000.0,
+    "T": 4e-06,
+    "plateau": true
+  },
+  "ahs_layout": {
+    "broken_edges": [
+      [
+        "off_m0_h8",
+        "off_m0_h7"
+      ],
+      [
+        "off_m0_h8",
+        "off_m1_h7"
+      ],
+      [
+        "off_m1_h8",
+        "off_m0_h7"
+      ],
+      [
+        "off_m1_h8",
+        "off_m1_h7"
+      ],
+      [
+        "off_m1_h8",
+        "off_m2_h7"
+      ],
+      [
+        "off_m2_h8",
+        "off_m1_h7"
+      ],
+      [
+        "off_m2_h8",
+        "off_m2_h7"
+      ],
+      [
+        "off_m2_h8",
+        "off_m3_h7"
+      ],
+      [
+        "off_m3_h8",
+        "off_m2_h7"
+      ],
+      [
+        "off_m3_h8",
+        "off_m3_h7"
+      ],
+      [
+        "off_m3_h8",
+        "off_m4_h7"
+      ],
+      [
+        "off_m4_h8",
+        "off_m3_h7"
+      ],
+      [
+        "off_m4_h8",
+        "off_m4_h7"
+      ],
+      [
+        "off_m4_h8",
+        "off_m5_h7"
+      ],
+      [
+        "off_m5_h8",
+        "off_m4_h7"
+      ],
+      [
+        "off_m5_h8",
+        "off_m5_h7"
+      ]
+    ],
+    "broken_edge_count": 16,
+    "fov_ok": true
+  },
+  "gate": "PASSED",
+  "gate_threshold": 0.5,
+  "gate_note": "Post-processed ratio 0.827 ≥ 0.5 hardware threshold",
+  "pipeline_version": "ahs-inner-kernel-wave2",
+  "timestamp": "2026-06-30T04:20:28.976459+00:00",
+  "total_runtime_s": 257.52749914862216,
+  "graph": {
+    "n_nodes": 40,
+    "n_edges": 108,
+    "weight_min": -515.25,
+    "weight_max": 599.5,
+    "weight_mean": 395.805
+  }
+}

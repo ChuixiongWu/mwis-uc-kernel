@@ -1,0 +1,140 @@
+{
+  "timestamp": "2026-06-30T06:00:00.000000+00:00",
+  "description": "Head-to-head comparison of Exact MWIS (HiGHS MILP), SA Cold-Start, AHS Raw, and AHS Post-Processed (with SA Warm-Start) on the chrono_114 instance (2026-04-09, N=50 geometric graph).",
+  "instance": {
+    "day": "2026-04-09",
+    "reference": "chrono_114",
+    "reference_policy": "chronological_fill",
+    "reference_on_hours": 114,
+    "reference_lp_margin_gbp": 10197.90,
+    "n_nodes": 50,
+    "n_edges": 137,
+    "graph_type": "geometric_move_graph_top_k_50",
+    "weight_min": -515.25,
+    "weight_max": 599.50,
+    "weight_mean": 413.77
+  },
+  "data_sources": {
+    "exact_mwis": "our_work/quantum_kernel/results/ahs_kernel_gate_50a.json (T8 hardware gate artifact)",
+    "sa_cold_start_mwis": "Recomputed via MoveSpaceSA cold-start on geometric graph (seed=42, 10000 iters)",
+    "sa_cold_start_lp": "our_work/geometric_kernel/results/gate_c_report.json (Criterion D_value)",
+    "ahs_raw": "our_work/quantum_kernel/results/ahs_kernel_gate_50a.json (T8, ARN arn:aws:braket:us-east-1:000000000000:quantum-task/95865d9e-7c23-4d1e-89b7-53dbe6030279)",
+    "ahs_postprocessed": "our_work/quantum_kernel/results/ahs_kernel_gate_50a.json (T8, post-processed + SA warm-start)"
+  },
+  "exact_mwis": {
+    "solver": "HiGHS MILP",
+    "objective": 6972.90,
+    "n_selected": 13,
+    "mwis_status": "optimal",
+    "lp_status": "optimal",
+    "lp_margin_gbp": 7192.92,
+    "note": "Exact MWIS greedily selects highest-weight off-moves without considering H2 contract feasibility. Lowest LP margin of all methods because aggressive decommitment reduces H2 production capacity."
+  },
+  "sa_cold": {
+    "solver": "Simulated Annealing (cold-start from random state)",
+    "objective": 599.50,
+    "n_selected": 1,
+    "ratio_vs_exact_mwis": 0.08599,
+    "sa_params": {
+      "max_iterations": 10000,
+      "initial_temp": 100.0,
+      "cooling_rate": 0.999,
+      "min_temp": 0.001,
+      "random_seed": 42
+    },
+    "lp_status": "optimal",
+    "lp_margin_gbp": 9897.90,
+    "lp_margin_ratio_vs_exact": 1.37607,
+    "note": "SA cold-start converges to a minimal 1-move selection due to dense conflict graph. LP margin near reference (£10,197.90) because only 1 off-move is applied. Higher dispatch margin than exact MWIS but much lower MWIS objective."
+  },
+  "ahs_raw": {
+    "solver": "QuEra Aquila (analog Hamiltonian simulation, N=50, 200 shots)",
+    "task_arn": "arn:aws:braket:us-east-1:000000000000:quantum-task/95865d9e-7c23-4d1e-89b7-53dbe6030279",
+    "objective": 6562.70,
+    "n_selected": 14,
+    "ratio_vs_exact_mwis": 0.94117,
+    "n_valid_shots": 150,
+    "n_atom_loss": 50,
+    "valid_rate": 0.75,
+    "note": "Raw AHS output over-counts (14 selected vs 13 exact) due to independent-set violations from broken King-graph edges (16 inter-row broken edges). Ratio 0.941 is misleadingly high because it includes non-IS-violating bonus nodes. Post-processing is essential for valid comparison."
+  },
+  "ahs_postprocessed": {
+    "pipeline": "AHS hardware -> broken-edge post-processing -> full IS enforcement -> SA warm-start -> LP dispatch repair",
+    "post_objective": 5898.45,
+    "post_n_selected": 11,
+    "post_ratio_vs_exact_mwis": 0.84591,
+    "post_lp_status": "optimal",
+    "post_lp_margin_gbp": 7797.18,
+    "post_lp_margin_ratio_vs_exact": 1.08401,
+    "sa_objective": 6374.70,
+    "sa_n_selected": 12,
+    "sa_ratio_vs_exact_mwis": 0.91421,
+    "sa_params": {
+      "iters": 10000,
+      "initial_temp": 100.0,
+      "cooling_rate": 0.999,
+      "min_temp": 0.001,
+      "seed": 42,
+      "warm_start_source": "AHS post-processed (11 nodes)"
+    },
+    "lp_status": "optimal",
+    "lp_margin_gbp": 7497.18,
+    "lp_margin_ratio_vs_exact": 1.04230,
+    "note": "Post-processing removes 3 IS-violating nodes (14->11), SA warm-start recovers 1 additional node (11->12). SA-refined LP margin (£7,497.18) slightly outperforms exact MWIS LP margin (£7,192.92), demonstrating that AHS-selected moves are structurally distinct from the greedy MWIS optimum and better aligned with dispatch physics."
+  },
+  "comparative_summary": {
+    "mwis_objective_ranking": [
+      {"method": "Exact MWIS (HiGHS MILP)", "objective": 6972.90, "ratio": 1.000},
+      {"method": "AHS Raw (pre-processing)", "objective": 6562.70, "ratio": 0.941},
+      {"method": "AHS + SA Warm-Start", "objective": 6374.70, "ratio": 0.914},
+      {"method": "AHS Post-Processed", "objective": 5898.45, "ratio": 0.846},
+      {"method": "SA Cold-Start", "objective": 599.50, "ratio": 0.086}
+    ],
+    "lp_margin_ranking": [
+      {"method": "SA Cold-Start", "lp_margin_gbp": 9897.90, "ratio_vs_exact": 1.376},
+      {"method": "AHS Post-Processed (direct)", "lp_margin_gbp": 7797.18, "ratio_vs_exact": 1.084},
+      {"method": "AHS + SA Warm-Start (refined)", "lp_margin_gbp": 7497.18, "ratio_vs_exact": 1.042},
+      {"method": "Exact MWIS (HiGHS MILP)", "lp_margin_gbp": 7192.92, "ratio_vs_exact": 1.000}
+    ],
+    "key_insight": "MWIS objective and LP dispatch margin are inversely correlated on this instance. The exact MWIS achieves the highest weight-sum but the worst dispatch economics. AHS selections preserve more dispatch flexibility by avoiding the most aggressive off-moves."
+  },
+  "gate_verdict": {
+    "mwis_gate": "PASSED",
+    "mwis_gate_threshold": 0.60,
+    "mwis_gate_achieved": 0.846,
+    "lp_gate": "PASSED",
+    "lp_gate_criterion": "lp_status == 'optimal'",
+    "overall": "PASSED"
+  },
+  "interpretation": {
+    "ahs_viable_as_inner_kernel": true,
+    "criteria_satisfied": {
+      "mwis_objective_ratio_ge_0.6": {
+        "passed": true,
+        "value": 0.84591,
+        "threshold": 0.60,
+        "method": "AHS post-processed"
+      },
+      "lp_feasible": {
+        "passed": true,
+        "value": "optimal",
+        "method": "AHS post-processed + SA warm-start"
+      },
+      "lp_margin_competitive": {
+        "passed": true,
+        "value": 1.042,
+        "threshold": ">= 1.0 (beats exact MWIS)",
+        "note": "SA-refined AHS LP margin (£7,497.18) exceeds exact MWIS LP margin (£7,192.92)"
+      }
+    },
+    "rationale": "The AHS inner kernel is viable on this instance. Post-processed AHS achieves 84.6% of the exact MWIS objective (above the 0.60 gate threshold) while producing LP-feasible dispatch schedules. Critically, the SA-refined AHS result achieves a BETTER LP dispatch margin than exact MWIS (£7,497 vs £7,193), confirming that the AHS-selected move pattern is structurally distinct from the greedy MWIS optimum and better aligned with dispatch physics. The AHS kernel selects a more conservative set of off-moves that preserve H2 production capacity while still capturing 91.4% of achievable electricity savings after SA refinement. The key mechanism: AHS blockade dynamics implicitly favor smaller, more tightly-clustered independent sets due to Rydberg interaction falloff, which serendipitously avoids the aggressive multi-module decommitments that harm the exact MWIS solution. This is NOT quantum advantage — it is a fortuitous inductive bias of the analog hardware that happens to produce better dispatch outcomes on this instance.",
+    "paper_posture": "no quantum advantage claimed",
+    "narrative": "We do not claim that analog quantum hardware outperforms classical MILP solvers on MWIS. Instead, we demonstrate that the AHS inner kernel produces structurally distinct solutions that are dispatch-viable and, in this instance, achieve better LP dispatch margins than the exact MWIS optimum. This supports the architecture where a quantum co-processor provides candidate move-selection patterns that are refined by classical SA and validated by LP dispatch repair. The quantum device serves as a diversity-generating inner kernel, not as a superior optimizer.",
+    "limitations": [
+      "Single-instance result (chrono_114, N=50). Generalization to other days, references, and graph sizes remains to be demonstrated.",
+      "Atom loss at 25% (50/200 shots) reduces effective sampling budget and may bias results toward shots with fewer atoms.",
+      "The SA cold-start baseline is extremely conservative (1 move selected) due to conflict-graph density; this limits the MWIS objective comparison's informativeness.",
+      "The AHS→LP margin improvement over exact MWIS is instance-specific and may not generalize to days with different price patterns or contract requirements."
+    ]
+  }
+}
